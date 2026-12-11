@@ -1,0 +1,38 @@
+client:
+[*]    2.1s mode=churn done=3808 reset=0 conn_fail=0 proto_err=0 goaway=0
+[*]    4.2s mode=churn done=9401 reset=0 conn_fail=0 proto_err=0 goaway=0
+[*]    6.3s mode=churn done=16042 reset=0 conn_fail=0 proto_err=0 goaway=0
+[*]    8.3s mode=churn done=22032 reset=0 conn_fail=0 proto_err=0 goaway=0
+[*]   10.3s mode=churn done=28568 reset=0 conn_fail=0 proto_err=0 goaway=0
+[*]   12.3s mode=churn done=34953 reset=0 conn_fail=0 proto_err=0 goaway=0
+[*]   14.3s mode=churn done=40892 reset=0 conn_fail=0 proto_err=0 goaway=0
+[*]   16.3s mode=churn done=47450 reset=0 conn_fail=0 proto_err=0 goaway=0
+[*]   18.3s mode=churn done=53551 reset=0 conn_fail=0 proto_err=0 goaway=0
+[*]   20.4s mode=churn done=60986 reset=0 conn_fail=0 proto_err=0 goaway=0
+[*]   22.4s mode=churn done=68302 reset=0 conn_fail=0 proto_err=0 goaway=0
+[*]   24.4s mode=churn done=75329 reset=0 conn_fail=0 proto_err=0 goaway=0
+[*]   26.4s mode=churn done=82372 reset=0 conn_fail=0 proto_err=0 goaway=0
+[*]   28.4s mode=churn done=90006 reset=0 conn_fail=0 proto_err=0 goaway=0
+[*]   30.5s mode=churn done=96992 reset=0 conn_fail=0 proto_err=0 goaway=0
+[*]   32.5s mode=churn done=104034 reset=0 conn_fail=0 proto_err=0 goaway=0
+[*]   34.5s mode=churn done=110849 reset=0 conn_fail=0 proto_err=0 goaway=0
+[*]   36.5s mode=churn done=115485 reset=0 conn_fail=0 proto_err=0 goaway=0
+[*]   38.5s mode=churn done=116021 reset=0 conn_fail=0 proto_err=0 goaway=0
+[*]   40.5s mode=churn done=116268 reset=0 conn_fail=0 proto_err=0 goaway=0
+[*]   42.5s mode=churn done=116930 reset=0 conn_fail=0 proto_err=0 goaway=0
+[*]   44.5s mode=churn done=117382 reset=0 conn_fail=0 proto_err=0 goaway=0
+[*]   46.9s mode=churn done=117751 reset=0 conn_fail=0 proto_err=0 goaway=0
+[*]   48.9s mode=churn done=117841 reset=0 conn_fail=0 proto_err=0 goaway=0
+[*]   50.9s mode=churn done=118759 reset=0 conn_fail=0 proto_err=0 goaway=0
+[*]   52.9s mode=churn done=119344 reset=0 conn_fail=0 proto_err=0 goaway=0
+[*]   54.9s mode=churn done=119387 reset=0 conn_fail=0 proto_err=0 goaway=0
+[*]   56.9s mode=churn done=119959 reset=0 conn_fail=0 proto_err=0 goaway=0
+[*]   59.3s mode=churn done=120133 reset=0 conn_fail=0 proto_err=0 goaway=0
+[*]   61.6s mode=churn done=120169 reset=0 conn_fail=0 proto_err=0 goaway=0
+[*]   63.9s mode=churn done=120439 reset=0 conn_fail=0 proto_err=0 goaway=0
+[*]   66.0s mode=churn done=120505 reset=0 conn_fail=0 proto_err=0 goaway=0
+[*]   68.0s mode=churn done=120528 reset=0 conn_fail=0 proto_err=0 goaway=0
+[*]   70.0s mode=churn done=123656 reset=0 conn_fail=0 proto_err=0 goaway=0
+[*]   72.0s mode=churn done=124428 reset=0 conn_fail=0 proto_err=0 goaway=0
+[+] final: {'done': 124428, 'reset': 0, 'conn_fail': 0, 'proto_err': 0, 'goaway': 0}
+error_log crash count: 0

@@ -1,0 +1,9 @@
+HOOK frame=ssl_hook_Fixup ssl=0x624000252100
+REQ c2=0x7e59096180a0 c1=0x7e591ab42350
+FOUND filter_ctx=0x7e591ab42740 pssl=0x624000252100
+CALL ssl_filter_io_shutdown(ctx=0x7e591ab42740, c1=0x7e591ab42350, 0)
+AFTER_SHUTDOWN ssl=0x624000252100 asan_shadow=253 poisoned=True
+RESUME_WORKER
+STOPPED_AGAIN
+ASAN_REPORTS=/tmp/asan/asan.25
+RESULT: poisoned=True

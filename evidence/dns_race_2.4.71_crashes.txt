@@ -1,0 +1,5 @@
+[Thu Dec 10 09:11:36.291994 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 10 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:11:36.294957 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 85 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:11:38.300321 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 366 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:11:39.303912 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 367 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:11:40.307933 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 692 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71

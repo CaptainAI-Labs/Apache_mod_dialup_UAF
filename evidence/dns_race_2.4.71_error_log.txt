@@ -1,0 +1,122 @@
+[Thu Dec 10 09:11:36.291994 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 10 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:11:36.294957 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 85 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:11:36.297387 2026] [http2:info] [pid 366:tid 366] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:11:36.297887 2026] [http2:info] [pid 367:tid 367] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:11:38.300321 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 366 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:11:38.304150 2026] [http2:info] [pid 692:tid 692] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:11:38.788172 2026] [authz_host:error] [pid 367:tid 391] [remote 127.0.0.1:43824] AH01753: access check of 'dnsaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.lab' to /dns failed, reason: unable to get the remote host name
+[Thu Dec 10 09:11:38.788372 2026] [authz_core:error] [pid 367:tid 391] [remote 127.0.0.1:43824] AH01630: client denied by server configuration: /srv/www/dns
+[Thu Dec 10 09:11:38.788306 2026] [authz_host:error] [pid 367:tid 609] [remote 127.0.0.1:43824] AH01753: access check of 'dnsaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.lab' to /dns failed, reason: unable to get the remote host name
+[Thu Dec 10 09:11:38.788616 2026] [authz_core:error] [pid 367:tid 609] [remote 127.0.0.1:43824] AH01630: client denied by server configuration: /srv/www/dns
+[Thu Dec 10 09:11:39.303912 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 367 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:11:39.306874 2026] [http2:info] [pid 855:tid 855] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:11:40.307933 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 692 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:11:40.311634 2026] [http2:info] [pid 1018:tid 1018] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:11:41.311239 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 855 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:11:41.314460 2026] [http2:info] [pid 1181:tid 1181] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:11:44.319211 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 1181 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:11:44.323527 2026] [http2:info] [pid 1344:tid 1344] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:11:46.323912 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 1018 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:11:46.325911 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 1344 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:11:46.326567 2026] [http2:info] [pid 1507:tid 1507] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:11:46.328507 2026] [http2:info] [pid 1511:tid 1511] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:11:47.330132 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 1507 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:11:47.334622 2026] [http2:info] [pid 1833:tid 1833] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:11:48.333391 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 1833 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:11:48.336369 2026] [http2:info] [pid 1996:tid 1996] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:11:49.335935 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 1511 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:11:49.338470 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 1996 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:11:49.339184 2026] [http2:info] [pid 2159:tid 2159] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:11:49.342080 2026] [http2:info] [pid 2168:tid 2168] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:11:51.342906 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 2168 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:11:51.346954 2026] [http2:info] [pid 2485:tid 2485] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:11:53.347901 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 2485 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:11:53.352155 2026] [http2:info] [pid 2648:tid 2648] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:11:55.351904 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 2159 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:11:55.354173 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 2648 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:11:55.354861 2026] [http2:info] [pid 2811:tid 2811] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:11:55.359994 2026] [http2:info] [pid 2842:tid 2842] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:11:58.363913 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 2811 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:11:58.366713 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 2842 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:11:58.366943 2026] [http2:info] [pid 3137:tid 3137] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:11:58.371629 2026] [http2:info] [pid 3162:tid 3162] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:00.370947 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 3137 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:00.374179 2026] [http2:info] [pid 3463:tid 3463] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:01.373912 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 3162 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:01.377305 2026] [http2:info] [pid 3626:tid 3626] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:03.378901 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 3463 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:03.382626 2026] [http2:info] [pid 3789:tid 3789] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:06.383911 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 3626 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:06.387547 2026] [http2:info] [pid 3952:tid 3952] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:07.387316 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 3789 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:07.390880 2026] [http2:info] [pid 4115:tid 4115] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:08.389923 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 3952 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:08.392918 2026] [http2:info] [pid 4278:tid 4278] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:09.392914 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 4115 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:09.395852 2026] [http2:info] [pid 4441:tid 4441] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:11.396888 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 4441 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:11.399918 2026] [http2:info] [pid 4604:tid 4604] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:12.399901 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 4604 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:12.402775 2026] [http2:info] [pid 4767:tid 4767] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:14.403916 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 4278 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:14.407482 2026] [http2:info] [pid 4930:tid 4930] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:16.407911 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 4767 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:16.410715 2026] [http2:info] [pid 5093:tid 5093] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:17.410912 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 4930 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:17.413036 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 5093 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:17.413609 2026] [http2:info] [pid 5256:tid 5256] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:17.415714 2026] [http2:info] [pid 5268:tid 5268] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:19.416938 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 5268 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:19.420613 2026] [http2:info] [pid 5582:tid 5582] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:20.421555 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 5256 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:20.424911 2026] [http2:info] [pid 5745:tid 5745] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:21.428905 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 5582 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:21.431516 2026] [http2:info] [pid 5908:tid 5908] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:22.431914 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 5745 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:22.433985 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 5908 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:22.434764 2026] [http2:info] [pid 6071:tid 6071] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:22.437377 2026] [http2:info] [pid 6074:tid 6074] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:24.438002 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 6071 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:24.440425 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 6074 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:24.441195 2026] [http2:info] [pid 6397:tid 6397] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:24.443644 2026] [http2:info] [pid 6402:tid 6402] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:24.993109 2026] [authz_host:error] [pid 6402:tid 6540] [remote 127.0.0.1:34414] AH01753: access check of 'dnsaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.lab' to /dns failed, reason: unable to get the remote host name
+[Thu Dec 10 09:12:24.993167 2026] [authz_core:error] [pid 6402:tid 6540] [remote 127.0.0.1:34414] AH01630: client denied by server configuration: /srv/www/dns
+[Thu Dec 10 09:12:25.444907 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 6397 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:25.446991 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 6402 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:25.447643 2026] [http2:info] [pid 6723:tid 6723] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:25.449821 2026] [http2:info] [pid 6735:tid 6735] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:27.451241 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 6735 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:27.454510 2026] [http2:info] [pid 7049:tid 7049] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:28.454961 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 6723 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:28.461409 2026] [http2:info] [pid 7212:tid 7212] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:29.460933 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 7049 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:29.466687 2026] [http2:info] [pid 7375:tid 7375] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:30.465932 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 7212 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:30.470656 2026] [http2:info] [pid 7538:tid 7538] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:32.470899 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 7375 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:32.473689 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 7538 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:32.476980 2026] [http2:info] [pid 7701:tid 7701] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:32.476982 2026] [http2:info] [pid 7702:tid 7702] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:34.480912 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 7701 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:34.484065 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 7702 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:34.484761 2026] [http2:info] [pid 8027:tid 8027] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:34.489662 2026] [http2:info] [pid 8052:tid 8052] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:36.494911 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 8027 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:36.497046 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 8052 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:36.497765 2026] [http2:info] [pid 8353:tid 8353] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:36.500881 2026] [http2:info] [pid 8360:tid 8360] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:37.500912 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 8353 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:37.503859 2026] [http2:info] [pid 8679:tid 8679] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:38.503913 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 8360 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:38.508348 2026] [http2:info] [pid 8842:tid 8842] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:39.507930 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 8679 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:39.510133 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 8842 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:39.510797 2026] [http2:info] [pid 9005:tid 9005] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:39.513045 2026] [http2:info] [pid 9018:tid 9018] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:42.514929 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 9005 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:42.517152 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 9018 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:42.518730 2026] [http2:info] [pid 9331:tid 9331] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:42.520004 2026] [http2:info] [pid 9336:tid 9336] h2_workers: created with min=32 max=128 idle_ms=600000
+[Thu Dec 10 09:12:43.519924 2026] [core:notice] [pid 1:tid 1] AH00051: child pid 9331 exit signal Segmentation fault (11), possible coredump in /opt/httpd-2.4.71
+[Thu Dec 10 09:12:43.526565 2026] [http2:info] [pid 9657:tid 9657] h2_workers: created with min=32 max=128 idle_ms=600000

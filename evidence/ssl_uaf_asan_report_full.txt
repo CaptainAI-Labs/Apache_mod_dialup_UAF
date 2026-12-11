@@ -1,0 +1,108 @@
+=================================================================
+==25==ERROR: AddressSanitizer: heap-use-after-free on address 0x624000252130 at pc 0x7e592b8e13a5 bp 0x7e59296a39d0 sp 0x7e59296a39c8
+READ of size 8 at 0x624000252130 thread T4
+    #0 0x7e592b8e13a4 in SSL_get_servername ssl/ssl_lib.c:2827
+    #1 0x7e592c5aeed6 in ssl_hook_Fixup /usr/src/ossl71/httpd-2.4.71/modules/ssl/ssl_engine_kernel.c:1378
+    #2 0x4941f4 in ap_run_fixups /usr/src/ossl71/httpd-2.4.71/server/request.c:86
+    #3 0x49cd7f in ap_process_request_internal /usr/src/ossl71/httpd-2.4.71/server/request.c:416
+    #4 0x4f030b in ap_process_async_request /usr/src/ossl71/httpd-2.4.71/modules/http/http_request.c:450
+    #5 0x4f05a0 in ap_process_request /usr/src/ossl71/httpd-2.4.71/modules/http/http_request.c:487
+    #6 0x7e592aedd98e in c2_process /usr/src/ossl71/httpd-2.4.71/modules/http2/h2_c2.c:797
+    #7 0x7e592aedd98e in h2_c2_hook_process /usr/src/ossl71/httpd-2.4.71/modules/http2/h2_c2.c:914
+    #8 0x4cd556 in ap_run_process_connection /usr/src/ossl71/httpd-2.4.71/server/connection.c:42
+    #9 0x7e592aedef76 in h2_c2_process /usr/src/ossl71/httpd-2.4.71/modules/http2/h2_c2.c:722
+    #10 0x7e592af37af3 in slot_run /usr/src/ossl71/httpd-2.4.71/modules/http2/h2_workers.c:299
+    #11 0x44cb33 in thread_start /usr/src/ossl71/httpd-2.4.71/server/util.c:3198
+    #12 0x7e592d240914 in start_thread nptl/pthread_create.c:442
+    #13 0x7e592d2c026f in clone ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+0x624000252130 is located 48 bytes inside of 7608-byte region [0x624000252100,0x624000253eb8)
+freed by thread T4 here:
+    #0 0x7e592d5566a8 in __interceptor_free ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:52
+    #1 0x7e592b3ad515 in CRYPTO_free crypto/mem.c:265
+    #2 0x7e592b8eb3fd in SSL_free ssl/ssl_lib.c:1270
+    #3 0x7e592c59b022 in ssl_filter_io_shutdown /usr/src/ossl71/httpd-2.4.71/modules/ssl/ssl_engine_io.c:1162
+    #4 0x7e59296a397e  (<unknown module>)
+    #5 0x7e59296a398f  (<unknown module>)
+
+previously allocated by thread T35 here:
+    #0 0x7e592d5579cf in __interceptor_malloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:69
+    #1 0x7e592b3ad4ef in CRYPTO_malloc crypto/mem.c:198
+    #2 0x7e592b3ad622 in CRYPTO_zalloc crypto/mem.c:205
+    #3 0x7e592b8eb54f in SSL_new ssl/ssl_lib.c:691
+    #4 0x7e592c57e482 in ssl_init_ssl_connection /usr/src/ossl71/httpd-2.4.71/modules/ssl/mod_ssl.c:607
+    #5 0x7e592c57ea62 in ssl_hook_pre_connection /usr/src/ossl71/httpd-2.4.71/modules/ssl/mod_ssl.c:686
+    #6 0x4cd80a in ap_run_pre_connection /usr/src/ossl71/httpd-2.4.71/server/connection.c:43
+    #7 0x49186d in ap_pre_connection /usr/src/ossl71/httpd-2.4.71/server/core.c:5365
+    #8 0x7e592cb1a0be in process_socket /usr/src/ossl71/httpd-2.4.71/server/mpm/event/event.c:1046
+    #9 0x7e592cb1b9ff in worker_thread /usr/src/ossl71/httpd-2.4.71/server/mpm/event/event.c:2252
+    #10 0x44cb33 in thread_start /usr/src/ossl71/httpd-2.4.71/server/util.c:3198
+    #11 0x7e592d240914 in start_thread nptl/pthread_create.c:442
+
+Thread T4 created by T0 here:
+    #0 0x7e592d4e8726 in __interceptor_pthread_create ../../../../src/libsanitizer/asan/asan_interceptors.cpp:207
+    #1 0x4568b1 in ap_thread_create /usr/src/ossl71/httpd-2.4.71/server/util.c:3210
+    #2 0x7e592af36a47 in activate_slot /usr/src/ossl71/httpd-2.4.71/modules/http2/h2_workers.c:135
+    #3 0x7e592af39442 in h2_workers_create /usr/src/ossl71/httpd-2.4.71/modules/http2/h2_workers.c:521
+    #4 0x7e592aed00cc in h2_c1_child_init /usr/src/ossl71/httpd-2.4.71/modules/http2/h2_c1.c:76
+    #5 0x7e592aec7ae0 in h2_child_init /usr/src/ossl71/httpd-2.4.71/modules/http2/mod_http2.c:167
+    #6 0x4b38f4 in ap_run_child_init /usr/src/ossl71/httpd-2.4.71/server/config.c:165
+    #7 0x7e592cb11a6b in child_main /usr/src/ossl71/httpd-2.4.71/server/mpm/event/event.c:2681
+    #8 0x7e592cb12abd in make_child /usr/src/ossl71/httpd-2.4.71/server/mpm/event/event.c:2834
+    #9 0x7e592cb12be1 in startup_children /usr/src/ossl71/httpd-2.4.71/server/mpm/event/event.c:2899
+    #10 0x7e592cb131d2 in event_run /usr/src/ossl71/httpd-2.4.71/server/mpm/event/event.c:3312
+    #11 0x45b30b in ap_run_mpm /usr/src/ossl71/httpd-2.4.71/server/mpm_common.c:95
+    #12 0x44733b in main /usr/src/ossl71/httpd-2.4.71/server/main.c:843
+    #13 0x7e592d1df249 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+
+Thread T35 created by T33 here:
+    #0 0x7e592d4e8726 in __interceptor_pthread_create ../../../../src/libsanitizer/asan/asan_interceptors.cpp:207
+    #1 0x4568b1 in ap_thread_create /usr/src/ossl71/httpd-2.4.71/server/util.c:3210
+    #2 0x7e592cb0f381 in start_threads /usr/src/ossl71/httpd-2.4.71/server/mpm/event/event.c:2501
+    #3 0x44cb33 in thread_start /usr/src/ossl71/httpd-2.4.71/server/util.c:3198
+    #4 0x7e592d240914 in start_thread nptl/pthread_create.c:442
+
+Thread T33 created by T0 here:
+    #0 0x7e592d4e8726 in __interceptor_pthread_create ../../../../src/libsanitizer/asan/asan_interceptors.cpp:207
+    #1 0x4568b1 in ap_thread_create /usr/src/ossl71/httpd-2.4.71/server/util.c:3210
+    #2 0x7e592cb12361 in child_main /usr/src/ossl71/httpd-2.4.71/server/mpm/event/event.c:2721
+    #3 0x7e592cb12abd in make_child /usr/src/ossl71/httpd-2.4.71/server/mpm/event/event.c:2834
+    #4 0x7e592cb12be1 in startup_children /usr/src/ossl71/httpd-2.4.71/server/mpm/event/event.c:2899
+    #5 0x7e592cb131d2 in event_run /usr/src/ossl71/httpd-2.4.71/server/mpm/event/event.c:3312
+    #6 0x45b30b in ap_run_mpm /usr/src/ossl71/httpd-2.4.71/server/mpm_common.c:95
+    #7 0x44733b in main /usr/src/ossl71/httpd-2.4.71/server/main.c:843
+    #8 0x7e592d1df249 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+
+SUMMARY: AddressSanitizer: heap-use-after-free ssl/ssl_lib.c:2827 in SSL_get_servername
+Shadow bytes around the buggy address:
+  0x0c48800423d0: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x0c48800423e0: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x0c48800423f0: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x0c4880042400: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x0c4880042410: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+=>0x0c4880042420: fd fd fd fd fd fd[fd]fd fd fd fd fd fd fd fd fd
+  0x0c4880042430: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x0c4880042440: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x0c4880042450: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x0c4880042460: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x0c4880042470: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+==25==ABORTING

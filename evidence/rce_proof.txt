@@ -1,0 +1,2 @@
+uid=33(www-data) gid=33(www-data) groups=33(www-data)
+Linux b2c5cb52c148 7.0.0-48-generic #48-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 13:12:37 UTC 2026 x86_64 GNU/Linux

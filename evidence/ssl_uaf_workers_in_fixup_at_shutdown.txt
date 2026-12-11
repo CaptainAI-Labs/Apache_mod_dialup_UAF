@@ -1,0 +1,912 @@
+Catchpoint 1 (load)
+warning: Error disabling address space randomization: Operation not permitted
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+
+Catchpoint 1
+  Inferior loaded /opt/httpd-2.4.71/modules/mod_ssl.so
+__GI__dl_debug_state () at ./elf/dl-debug.c:117
+117	./elf/dl-debug.c: No such file or directory.
+Breakpoint 2 at 0x77cfc9f9a91c: file ssl_engine_io.c, line 1061.
+Breakpoint 3 at 0x77cfc9f9922d: file ssl_engine_io.c, line 1173.
+Breakpoint 4 at 0x77cfc9f7b970
+AH00515: WARNING: MaxRequestWorkers of 128 would require 4 servers and would exceed ServerLimit of 2, decreasing to 64. To increase, please see the ServerLimit directive.
+warning: Temporarily disabling breakpoints for unloaded shared library "/opt/httpd-2.4.71/modules/mod_ssl.so"
+[New Thread 0x77cfc8b756c0 (LWP 27)]
+[New Thread 0x77cfc83746c0 (LWP 28)]
+[New Thread 0x77cfc7b736c0 (LWP 29)]
+[New Thread 0x77cfc73726c0 (LWP 30)]
+[New Thread 0x77cfc6b716c0 (LWP 31)]
+[New Thread 0x77cfc63706c0 (LWP 32)]
+[New Thread 0x77cfc5b6f6c0 (LWP 33)]
+[New Thread 0x77cfc536e6c0 (LWP 34)]
+[New Thread 0x77cfc4b6d6c0 (LWP 35)]
+[New Thread 0x77cfc436c6c0 (LWP 36)]
+[New Thread 0x77cfc3b6b6c0 (LWP 37)]
+[New Thread 0x77cfc336a6c0 (LWP 38)]
+[New Thread 0x77cfc2b696c0 (LWP 39)]
+[New Thread 0x77cfc23566c0 (LWP 40)]
+[New Thread 0x77cfc1b356c0 (LWP 41)]
+[New Thread 0x77cfc13146c0 (LWP 42)]
+[New Thread 0x77cfc0af36c0 (LWP 43)]
+[New Thread 0x77cfc02d26c0 (LWP 44)]
+[New Thread 0x77cfbfab16c0 (LWP 45)]
+[New Thread 0x77cfbf2906c0 (LWP 46)]
+[New Thread 0x77cfbea6f6c0 (LWP 47)]
+[New Thread 0x77cfbe24e6c0 (LWP 48)]
+[New Thread 0x77cfbda2d6c0 (LWP 49)]
+[New Thread 0x77cfbd20c6c0 (LWP 50)]
+[New Thread 0x77cfbc9eb6c0 (LWP 51)]
+[New Thread 0x77cfbc1ca6c0 (LWP 52)]
+[New Thread 0x77cfbb9a96c0 (LWP 53)]
+[New Thread 0x77cfbb1886c0 (LWP 54)]
+[New Thread 0x77cfba9676c0 (LWP 55)]
+[New Thread 0x77cfba1466c0 (LWP 56)]
+[New Thread 0x77cfb99256c0 (LWP 57)]
+[New Thread 0x77cfb91046c0 (LWP 58)]
+[New Thread 0x77cfb88d36c0 (LWP 59)]
+[New Thread 0x77cfb80b46c0 (LWP 60)]
+[New Thread 0x77cfb78a36c0 (LWP 61)]
+[New Thread 0x77cfb70846c0 (LWP 62)]
+[New Thread 0x77cfb68656c0 (LWP 63)]
+[New Thread 0x77cfb60466c0 (LWP 64)]
+[New Thread 0x77cfb58276c0 (LWP 65)]
+[New Thread 0x77cfb50086c0 (LWP 66)]
+[New Thread 0x77cfb47e96c0 (LWP 67)]
+[New Thread 0x77cfb3fca6c0 (LWP 68)]
+[New Thread 0x77cfb37ab6c0 (LWP 69)]
+[New Thread 0x77cfb2f8c6c0 (LWP 70)]
+[New Thread 0x77cfb276d6c0 (LWP 71)]
+[New Thread 0x77cfb1f4e6c0 (LWP 72)]
+[New Thread 0x77cfb172f6c0 (LWP 73)]
+[New Thread 0x77cfb0f106c0 (LWP 74)]
+[New Thread 0x77cfb06f16c0 (LWP 75)]
+[New Thread 0x77cfafed26c0 (LWP 76)]
+[New Thread 0x77cfaf6b36c0 (LWP 77)]
+[New Thread 0x77cfaee946c0 (LWP 78)]
+[New Thread 0x77cfae6756c0 (LWP 79)]
+[New Thread 0x77cfade566c0 (LWP 80)]
+[New Thread 0x77cfad6376c0 (LWP 81)]
+[New Thread 0x77cface186c0 (LWP 82)]
+[New Thread 0x77cfac5f96c0 (LWP 83)]
+[New Thread 0x77cfabdda6c0 (LWP 84)]
+[New Thread 0x77cfab5bb6c0 (LWP 85)]
+[New Thread 0x77cfaad9c6c0 (LWP 86)]
+[New Thread 0x77cfaa57d6c0 (LWP 87)]
+[New Thread 0x77cfa9d5e6c0 (LWP 88)]
+[New Thread 0x77cfa953f6c0 (LWP 89)]
+[New Thread 0x77cfa8d206c0 (LWP 90)]
+[New Thread 0x77cfa85016c0 (LWP 91)]
+[New Thread 0x77cfa7ce26c0 (LWP 92)]
+[Thread 0x77cfb88d36c0 (LWP 59) exited]
+[Switching to Thread 0x77cfb80b46c0 (LWP 60)]
+
+Thread 35 "httpd" hit Breakpoint 2, ssl_filter_io_shutdown (filter_ctx=filter_ctx@entry=0x77cfb88e0740, c=0x77cfb88e0350, abortive=abortive@entry=0) at ssl_engine_io.c:1061
+1061	{
+
+Thread 67 (Thread 0x77cfa7ce26c0 (LWP 92) "httpd"):
+#0  0x000077cfca9fd656 in epoll_wait (epfd=7, events=0x77cfb88f2698, maxevents=68, timeout=-1) at ../sysdeps/unix/sysv/linux/epoll_wait.c:30
+#1  0x000077cfcaafee6a in ?? () from /lib/x86_64-linux-gnu/libapr-1.so.0
+#2  0x000077cfca1d4cfe in listener_thread (thd=<optimized out>, dummy=<optimized out>) at event.c:1846
+#3  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#4  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#5  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 66 (Thread 0x77cfa85016c0 (LWP 91) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfb88f2158) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfb88f2158, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfb88f2158, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfb88f20e8, cond=0x77cfb88f2138) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfb88f2138, mutex=0x77cfb88f20e8) at ./nptl/pthread_cond_wait.c:458
+#5  0x00000000004d79d6 in ap_queue_pop_something (queue=0x77cfb88f20a0, sd=sd@entry=0x77cfa8500d50, sd_baton=sd_baton@entry=0x77cfa8500d70, p=p@entry=0x77cfa8500db0, te_out=te_out@entry=0x77cfa8500d90) at mpm_fdqueue.c:447
+#6  0x000077cfca1d8520 in worker_thread (thd=<optimized out>, dummy=<optimized out>) at event.c:2208
+#7  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#8  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#9  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 65 (Thread 0x77cfa8d206c0 (LWP 90) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfb88f2158) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfb88f2158, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfb88f2158, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfb88f20e8, cond=0x77cfb88f2138) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfb88f2138, mutex=0x77cfb88f20e8) at ./nptl/pthread_cond_wait.c:458
+#5  0x00000000004d79d6 in ap_queue_pop_something (queue=0x77cfb88f20a0, sd=sd@entry=0x77cfa8d1fd50, sd_baton=sd_baton@entry=0x77cfa8d1fd70, p=p@entry=0x77cfa8d1fdb0, te_out=te_out@entry=0x77cfa8d1fd90) at mpm_fdqueue.c:447
+#6  0x000077cfca1d8520 in worker_thread (thd=<optimized out>, dummy=<optimized out>) at event.c:2208
+#7  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#8  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#9  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 64 (Thread 0x77cfa953f6c0 (LWP 89) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfb88f2158) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfb88f2158, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfb88f2158, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfb88f20e8, cond=0x77cfb88f2138) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfb88f2138, mutex=0x77cfb88f20e8) at ./nptl/pthread_cond_wait.c:458
+#5  0x00000000004d79d6 in ap_queue_pop_something (queue=0x77cfb88f20a0, sd=sd@entry=0x77cfa953ed50, sd_baton=sd_baton@entry=0x77cfa953ed70, p=p@entry=0x77cfa953edb0, te_out=te_out@entry=0x77cfa953ed90) at mpm_fdqueue.c:447
+#6  0x000077cfca1d8520 in worker_thread (thd=<optimized out>, dummy=<optimized out>) at event.c:2208
+#7  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#8  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#9  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 63 (Thread 0x77cfa9d5e6c0 (LWP 88) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfb88f2158) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfb88f2158, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfb88f2158, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfb88f20e8, cond=0x77cfb88f2138) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfb88f2138, mutex=0x77cfb88f20e8) at ./nptl/pthread_cond_wait.c:458
+#5  0x00000000004d79d6 in ap_queue_pop_something (queue=0x77cfb88f20a0, sd=sd@entry=0x77cfa9d5dd50, sd_baton=sd_baton@entry=0x77cfa9d5dd70, p=p@entry=0x77cfa9d5ddb0, te_out=te_out@entry=0x77cfa9d5dd90) at mpm_fdqueue.c:447
+#6  0x000077cfca1d8520 in worker_thread (thd=<optimized out>, dummy=<optimized out>) at event.c:2208
+#7  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#8  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#9  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 62 (Thread 0x77cfaa57d6c0 (LWP 87) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfb88f2158) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfb88f2158, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfb88f2158, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfb88f20e8, cond=0x77cfb88f2138) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfb88f2138, mutex=0x77cfb88f20e8) at ./nptl/pthread_cond_wait.c:458
+#5  0x00000000004d79d6 in ap_queue_pop_something (queue=0x77cfb88f20a0, sd=sd@entry=0x77cfaa57cd50, sd_baton=sd_baton@entry=0x77cfaa57cd70, p=p@entry=0x77cfaa57cdb0, te_out=te_out@entry=0x77cfaa57cd90) at mpm_fdqueue.c:447
+#6  0x000077cfca1d8520 in worker_thread (thd=<optimized out>, dummy=<optimized out>) at event.c:2208
+#7  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#8  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#9  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 61 (Thread 0x77cfaad9c6c0 (LWP 86) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfb88f2158) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfb88f2158, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfb88f2158, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfb88f20e8, cond=0x77cfb88f2138) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfb88f2138, mutex=0x77cfb88f20e8) at ./nptl/pthread_cond_wait.c:458
+#5  0x00000000004d79d6 in ap_queue_pop_something (queue=0x77cfb88f20a0, sd=sd@entry=0x77cfaad9bd50, sd_baton=sd_baton@entry=0x77cfaad9bd70, p=p@entry=0x77cfaad9bdb0, te_out=te_out@entry=0x77cfaad9bd90) at mpm_fdqueue.c:447
+#6  0x000077cfca1d8520 in worker_thread (thd=<optimized out>, dummy=<optimized out>) at event.c:2208
+#7  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#8  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#9  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 60 (Thread 0x77cfab5bb6c0 (LWP 85) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfb88f2158) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfb88f2158, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfb88f2158, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfb88f20e8, cond=0x77cfb88f2138) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfb88f2138, mutex=0x77cfb88f20e8) at ./nptl/pthread_cond_wait.c:458
+#5  0x00000000004d79d6 in ap_queue_pop_something (queue=0x77cfb88f20a0, sd=sd@entry=0x77cfab5bad50, sd_baton=sd_baton@entry=0x77cfab5bad70, p=p@entry=0x77cfab5badb0, te_out=te_out@entry=0x77cfab5bad90) at mpm_fdqueue.c:447
+#6  0x000077cfca1d8520 in worker_thread (thd=<optimized out>, dummy=<optimized out>) at event.c:2208
+#7  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#8  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#9  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 59 (Thread 0x77cfabdda6c0 (LWP 84) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfb88f2158) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfb88f2158, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfb88f2158, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfb88f20e8, cond=0x77cfb88f2138) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfb88f2138, mutex=0x77cfb88f20e8) at ./nptl/pthread_cond_wait.c:458
+#5  0x00000000004d79d6 in ap_queue_pop_something (queue=0x77cfb88f20a0, sd=sd@entry=0x77cfabdd9d50, sd_baton=sd_baton@entry=0x77cfabdd9d70, p=p@entry=0x77cfabdd9db0, te_out=te_out@entry=0x77cfabdd9d90) at mpm_fdqueue.c:447
+#6  0x000077cfca1d8520 in worker_thread (thd=<optimized out>, dummy=<optimized out>) at event.c:2208
+#7  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#8  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#9  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 58 (Thread 0x77cfac5f96c0 (LWP 83) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfb88f2158) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfb88f2158, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfb88f2158, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfb88f20e8, cond=0x77cfb88f2138) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfb88f2138, mutex=0x77cfb88f20e8) at ./nptl/pthread_cond_wait.c:458
+#5  0x00000000004d79d6 in ap_queue_pop_something (queue=0x77cfb88f20a0, sd=sd@entry=0x77cfac5f8d50, sd_baton=sd_baton@entry=0x77cfac5f8d70, p=p@entry=0x77cfac5f8db0, te_out=te_out@entry=0x77cfac5f8d90) at mpm_fdqueue.c:447
+#6  0x000077cfca1d8520 in worker_thread (thd=<optimized out>, dummy=<optimized out>) at event.c:2208
+#7  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#8  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#9  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 57 (Thread 0x77cface186c0 (LWP 82) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfb88f2158) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfb88f2158, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfb88f2158, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfb88f20e8, cond=0x77cfb88f2138) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfb88f2138, mutex=0x77cfb88f20e8) at ./nptl/pthread_cond_wait.c:458
+#5  0x00000000004d79d6 in ap_queue_pop_something (queue=0x77cfb88f20a0, sd=sd@entry=0x77cface17d50, sd_baton=sd_baton@entry=0x77cface17d70, p=p@entry=0x77cface17db0, te_out=te_out@entry=0x77cface17d90) at mpm_fdqueue.c:447
+#6  0x000077cfca1d8520 in worker_thread (thd=<optimized out>, dummy=<optimized out>) at event.c:2208
+#7  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#8  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#9  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 56 (Thread 0x77cfad6376c0 (LWP 81) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfb88f2158) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfb88f2158, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfb88f2158, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfb88f20e8, cond=0x77cfb88f2138) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfb88f2138, mutex=0x77cfb88f20e8) at ./nptl/pthread_cond_wait.c:458
+#5  0x00000000004d79d6 in ap_queue_pop_something (queue=0x77cfb88f20a0, sd=sd@entry=0x77cfad636d50, sd_baton=sd_baton@entry=0x77cfad636d70, p=p@entry=0x77cfad636db0, te_out=te_out@entry=0x77cfad636d90) at mpm_fdqueue.c:447
+#6  0x000077cfca1d8520 in worker_thread (thd=<optimized out>, dummy=<optimized out>) at event.c:2208
+#7  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#8  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#9  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 55 (Thread 0x77cfade566c0 (LWP 80) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfb88f2158) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfb88f2158, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfb88f2158, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfb88f20e8, cond=0x77cfb88f2138) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfb88f2138, mutex=0x77cfb88f20e8) at ./nptl/pthread_cond_wait.c:458
+#5  0x00000000004d79d6 in ap_queue_pop_something (queue=0x77cfb88f20a0, sd=sd@entry=0x77cfade55d50, sd_baton=sd_baton@entry=0x77cfade55d70, p=p@entry=0x77cfade55db0, te_out=te_out@entry=0x77cfade55d90) at mpm_fdqueue.c:447
+#6  0x000077cfca1d8520 in worker_thread (thd=<optimized out>, dummy=<optimized out>) at event.c:2208
+#7  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#8  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#9  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 54 (Thread 0x77cfae6756c0 (LWP 79) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfb88f2158) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfb88f2158, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfb88f2158, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfb88f20e8, cond=0x77cfb88f2138) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfb88f2138, mutex=0x77cfb88f20e8) at ./nptl/pthread_cond_wait.c:458
+#5  0x00000000004d79d6 in ap_queue_pop_something (queue=0x77cfb88f20a0, sd=sd@entry=0x77cfae674d50, sd_baton=sd_baton@entry=0x77cfae674d70, p=p@entry=0x77cfae674db0, te_out=te_out@entry=0x77cfae674d90) at mpm_fdqueue.c:447
+#6  0x000077cfca1d8520 in worker_thread (thd=<optimized out>, dummy=<optimized out>) at event.c:2208
+#7  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#8  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#9  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 53 (Thread 0x77cfaee946c0 (LWP 78) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfb88f2158) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfb88f2158, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfb88f2158, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfb88f20e8, cond=0x77cfb88f2138) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfb88f2138, mutex=0x77cfb88f20e8) at ./nptl/pthread_cond_wait.c:458
+#5  0x00000000004d79d6 in ap_queue_pop_something (queue=0x77cfb88f20a0, sd=sd@entry=0x77cfaee93d50, sd_baton=sd_baton@entry=0x77cfaee93d70, p=p@entry=0x77cfaee93db0, te_out=te_out@entry=0x77cfaee93d90) at mpm_fdqueue.c:447
+#6  0x000077cfca1d8520 in worker_thread (thd=<optimized out>, dummy=<optimized out>) at event.c:2208
+#7  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#8  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#9  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 52 (Thread 0x77cfaf6b36c0 (LWP 77) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfb88f2158) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfb88f2158, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfb88f2158, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfb88f20e8, cond=0x77cfb88f2138) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfb88f2138, mutex=0x77cfb88f20e8) at ./nptl/pthread_cond_wait.c:458
+#5  0x00000000004d79d6 in ap_queue_pop_something (queue=0x77cfb88f20a0, sd=sd@entry=0x77cfaf6b2d50, sd_baton=sd_baton@entry=0x77cfaf6b2d70, p=p@entry=0x77cfaf6b2db0, te_out=te_out@entry=0x77cfaf6b2d90) at mpm_fdqueue.c:447
+#6  0x000077cfca1d8520 in worker_thread (thd=<optimized out>, dummy=<optimized out>) at event.c:2208
+#7  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#8  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#9  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 51 (Thread 0x77cfafed26c0 (LWP 76) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfb88f2158) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfb88f2158, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfb88f2158, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfb88f20e8, cond=0x77cfb88f2138) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfb88f2138, mutex=0x77cfb88f20e8) at ./nptl/pthread_cond_wait.c:458
+#5  0x00000000004d79d6 in ap_queue_pop_something (queue=0x77cfb88f20a0, sd=sd@entry=0x77cfafed1d50, sd_baton=sd_baton@entry=0x77cfafed1d70, p=p@entry=0x77cfafed1db0, te_out=te_out@entry=0x77cfafed1d90) at mpm_fdqueue.c:447
+#6  0x000077cfca1d8520 in worker_thread (thd=<optimized out>, dummy=<optimized out>) at event.c:2208
+#7  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#8  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#9  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 50 (Thread 0x77cfb06f16c0 (LWP 75) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfb88f2158) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfb88f2158, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfb88f2158, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfb88f20e8, cond=0x77cfb88f2138) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfb88f2138, mutex=0x77cfb88f20e8) at ./nptl/pthread_cond_wait.c:458
+#5  0x00000000004d79d6 in ap_queue_pop_something (queue=0x77cfb88f20a0, sd=sd@entry=0x77cfb06f0d50, sd_baton=sd_baton@entry=0x77cfb06f0d70, p=p@entry=0x77cfb06f0db0, te_out=te_out@entry=0x77cfb06f0d90) at mpm_fdqueue.c:447
+#6  0x000077cfca1d8520 in worker_thread (thd=<optimized out>, dummy=<optimized out>) at event.c:2208
+#7  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#8  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#9  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 49 (Thread 0x77cfb0f106c0 (LWP 74) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfb88f2158) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfb88f2158, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfb88f2158, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfb88f20e8, cond=0x77cfb88f2138) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfb88f2138, mutex=0x77cfb88f20e8) at ./nptl/pthread_cond_wait.c:458
+#5  0x00000000004d79d6 in ap_queue_pop_something (queue=0x77cfb88f20a0, sd=sd@entry=0x77cfb0f0fd50, sd_baton=sd_baton@entry=0x77cfb0f0fd70, p=p@entry=0x77cfb0f0fdb0, te_out=te_out@entry=0x77cfb0f0fd90) at mpm_fdqueue.c:447
+#6  0x000077cfca1d8520 in worker_thread (thd=<optimized out>, dummy=<optimized out>) at event.c:2208
+#7  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#8  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#9  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 48 (Thread 0x77cfb172f6c0 (LWP 73) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfb88f2158) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfb88f2158, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfb88f2158, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfb88f20e8, cond=0x77cfb88f2138) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfb88f2138, mutex=0x77cfb88f20e8) at ./nptl/pthread_cond_wait.c:458
+#5  0x00000000004d79d6 in ap_queue_pop_something (queue=0x77cfb88f20a0, sd=sd@entry=0x77cfb172ed50, sd_baton=sd_baton@entry=0x77cfb172ed70, p=p@entry=0x77cfb172edb0, te_out=te_out@entry=0x77cfb172ed90) at mpm_fdqueue.c:447
+#6  0x000077cfca1d8520 in worker_thread (thd=<optimized out>, dummy=<optimized out>) at event.c:2208
+#7  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#8  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#9  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 47 (Thread 0x77cfb1f4e6c0 (LWP 72) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfb88f2158) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfb88f2158, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfb88f2158, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfb88f20e8, cond=0x77cfb88f2138) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfb88f2138, mutex=0x77cfb88f20e8) at ./nptl/pthread_cond_wait.c:458
+#5  0x00000000004d79d6 in ap_queue_pop_something (queue=0x77cfb88f20a0, sd=sd@entry=0x77cfb1f4dd50, sd_baton=sd_baton@entry=0x77cfb1f4dd70, p=p@entry=0x77cfb1f4ddb0, te_out=te_out@entry=0x77cfb1f4dd90) at mpm_fdqueue.c:447
+#6  0x000077cfca1d8520 in worker_thread (thd=<optimized out>, dummy=<optimized out>) at event.c:2208
+#7  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#8  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#9  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 46 (Thread 0x77cfb276d6c0 (LWP 71) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfb88f2158) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfb88f2158, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfb88f2158, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfb88f20e8, cond=0x77cfb88f2138) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfb88f2138, mutex=0x77cfb88f20e8) at ./nptl/pthread_cond_wait.c:458
+#5  0x00000000004d79d6 in ap_queue_pop_something (queue=0x77cfb88f20a0, sd=sd@entry=0x77cfb276cd50, sd_baton=sd_baton@entry=0x77cfb276cd70, p=p@entry=0x77cfb276cdb0, te_out=te_out@entry=0x77cfb276cd90) at mpm_fdqueue.c:447
+#6  0x000077cfca1d8520 in worker_thread (thd=<optimized out>, dummy=<optimized out>) at event.c:2208
+#7  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#8  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#9  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 45 (Thread 0x77cfb2f8c6c0 (LWP 70) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfb88f2158) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfb88f2158, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfb88f2158, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfb88f20e8, cond=0x77cfb88f2138) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfb88f2138, mutex=0x77cfb88f20e8) at ./nptl/pthread_cond_wait.c:458
+#5  0x00000000004d79d6 in ap_queue_pop_something (queue=0x77cfb88f20a0, sd=sd@entry=0x77cfb2f8bd50, sd_baton=sd_baton@entry=0x77cfb2f8bd70, p=p@entry=0x77cfb2f8bdb0, te_out=te_out@entry=0x77cfb2f8bd90) at mpm_fdqueue.c:447
+#6  0x000077cfca1d8520 in worker_thread (thd=<optimized out>, dummy=<optimized out>) at event.c:2208
+#7  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#8  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#9  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 44 (Thread 0x77cfb37ab6c0 (LWP 69) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfb88f2158) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfb88f2158, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfb88f2158, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfb88f20e8, cond=0x77cfb88f2138) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfb88f2138, mutex=0x77cfb88f20e8) at ./nptl/pthread_cond_wait.c:458
+#5  0x00000000004d79d6 in ap_queue_pop_something (queue=0x77cfb88f20a0, sd=sd@entry=0x77cfb37aad50, sd_baton=sd_baton@entry=0x77cfb37aad70, p=p@entry=0x77cfb37aadb0, te_out=te_out@entry=0x77cfb37aad90) at mpm_fdqueue.c:447
+#6  0x000077cfca1d8520 in worker_thread (thd=<optimized out>, dummy=<optimized out>) at event.c:2208
+#7  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#8  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#9  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 43 (Thread 0x77cfb3fca6c0 (LWP 68) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfb88f2158) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfb88f2158, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfb88f2158, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfb88f20e8, cond=0x77cfb88f2138) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfb88f2138, mutex=0x77cfb88f20e8) at ./nptl/pthread_cond_wait.c:458
+#5  0x00000000004d79d6 in ap_queue_pop_something (queue=0x77cfb88f20a0, sd=sd@entry=0x77cfb3fc9d50, sd_baton=sd_baton@entry=0x77cfb3fc9d70, p=p@entry=0x77cfb3fc9db0, te_out=te_out@entry=0x77cfb3fc9d90) at mpm_fdqueue.c:447
+#6  0x000077cfca1d8520 in worker_thread (thd=<optimized out>, dummy=<optimized out>) at event.c:2208
+#7  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#8  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#9  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 42 (Thread 0x77cfb47e96c0 (LWP 67) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfb88f2158) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfb88f2158, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfb88f2158, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfb88f20e8, cond=0x77cfb88f2138) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfb88f2138, mutex=0x77cfb88f20e8) at ./nptl/pthread_cond_wait.c:458
+#5  0x00000000004d79d6 in ap_queue_pop_something (queue=0x77cfb88f20a0, sd=sd@entry=0x77cfb47e8d50, sd_baton=sd_baton@entry=0x77cfb47e8d70, p=p@entry=0x77cfb47e8db0, te_out=te_out@entry=0x77cfb47e8d90) at mpm_fdqueue.c:447
+#6  0x000077cfca1d8520 in worker_thread (thd=<optimized out>, dummy=<optimized out>) at event.c:2208
+#7  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#8  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#9  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 41 (Thread 0x77cfb50086c0 (LWP 66) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfb88f2158) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfb88f2158, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfb88f2158, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfb88f20e8, cond=0x77cfb88f2138) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfb88f2138, mutex=0x77cfb88f20e8) at ./nptl/pthread_cond_wait.c:458
+#5  0x00000000004d79d6 in ap_queue_pop_something (queue=0x77cfb88f20a0, sd=sd@entry=0x77cfb5007d50, sd_baton=sd_baton@entry=0x77cfb5007d70, p=p@entry=0x77cfb5007db0, te_out=te_out@entry=0x77cfb5007d90) at mpm_fdqueue.c:447
+#6  0x000077cfca1d8520 in worker_thread (thd=<optimized out>, dummy=<optimized out>) at event.c:2208
+#7  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#8  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#9  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 40 (Thread 0x77cfb58276c0 (LWP 65) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfb88f2158) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfb88f2158, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfb88f2158, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfb88f20e8, cond=0x77cfb88f2138) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfb88f2138, mutex=0x77cfb88f20e8) at ./nptl/pthread_cond_wait.c:458
+#5  0x00000000004d79d6 in ap_queue_pop_something (queue=0x77cfb88f20a0, sd=sd@entry=0x77cfb5826d50, sd_baton=sd_baton@entry=0x77cfb5826d70, p=p@entry=0x77cfb5826db0, te_out=te_out@entry=0x77cfb5826d90) at mpm_fdqueue.c:447
+#6  0x000077cfca1d8520 in worker_thread (thd=<optimized out>, dummy=<optimized out>) at event.c:2208
+#7  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#8  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#9  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 39 (Thread 0x77cfb60466c0 (LWP 64) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfb88f2158) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfb88f2158, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfb88f2158, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfb88f20e8, cond=0x77cfb88f2138) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfb88f2138, mutex=0x77cfb88f20e8) at ./nptl/pthread_cond_wait.c:458
+#5  0x00000000004d79d6 in ap_queue_pop_something (queue=0x77cfb88f20a0, sd=sd@entry=0x77cfb6045d50, sd_baton=sd_baton@entry=0x77cfb6045d70, p=p@entry=0x77cfb6045db0, te_out=te_out@entry=0x77cfb6045d90) at mpm_fdqueue.c:447
+#6  0x000077cfca1d8520 in worker_thread (thd=<optimized out>, dummy=<optimized out>) at event.c:2208
+#7  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#8  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#9  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 38 (Thread 0x77cfb68656c0 (LWP 63) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfb88f2158) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfb88f2158, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfb88f2158, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfb88f20e8, cond=0x77cfb88f2138) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfb88f2138, mutex=0x77cfb88f20e8) at ./nptl/pthread_cond_wait.c:458
+#5  0x00000000004d79d6 in ap_queue_pop_something (queue=0x77cfb88f20a0, sd=sd@entry=0x77cfb6864d50, sd_baton=sd_baton@entry=0x77cfb6864d70, p=p@entry=0x77cfb6864db0, te_out=te_out@entry=0x77cfb6864d90) at mpm_fdqueue.c:447
+#6  0x000077cfca1d8520 in worker_thread (thd=<optimized out>, dummy=<optimized out>) at event.c:2208
+#7  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#8  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#9  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 37 (Thread 0x77cfb70846c0 (LWP 62) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfb88f2158) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfb88f2158, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfb88f2158, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfb88f20e8, cond=0x77cfb88f2138) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfb88f2138, mutex=0x77cfb88f20e8) at ./nptl/pthread_cond_wait.c:458
+#5  0x00000000004d79d6 in ap_queue_pop_something (queue=0x77cfb88f20a0, sd=sd@entry=0x77cfb7083d50, sd_baton=sd_baton@entry=0x77cfb7083d70, p=p@entry=0x77cfb7083db0, te_out=te_out@entry=0x77cfb7083d90) at mpm_fdqueue.c:447
+#6  0x000077cfca1d8520 in worker_thread (thd=<optimized out>, dummy=<optimized out>) at event.c:2208
+#7  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#8  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#9  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 36 (Thread 0x77cfb78a36c0 (LWP 61) "httpd"):
+#0  0x000077cfca9fd656 in epoll_wait (epfd=15, events=0x77cfa5e0bc08, maxevents=2, timeout=60000) at ../sysdeps/unix/sysv/linux/epoll_wait.c:30
+#1  0x000077cfcaafee6a in ?? () from /lib/x86_64-linux-gnu/libapr-1.so.0
+#2  0x000077cfc9b8a179 in mplx_pollset_poll (on_ctx=<optimized out>, on_stream_output=<optimized out>, on_stream_input=<optimized out>, timeout=60000000, m=0x77cfa5e333b0) at h2_mplx.c:1269
+#3  h2_mplx_c1_poll (m=0x77cfa5e333b0, timeout=60000000, on_stream_input=on_stream_input@entry=0x77cfc9b984e0 <on_stream_input>, on_stream_output=on_stream_output@entry=0x77cfc9b98129 <on_stream_output>, on_ctx=on_ctx@entry=0x77cfa5e320a0) at h2_mplx.c:690
+#4  0x000077cfc9ba6f08 in h2_session_process (session=0x77cfa5e320a0, async=<optimized out>, pkeepalive=pkeepalive@entry=0x77cfb78a2b10) at h2_session.c:2102
+#5  0x000077cfc9b608be in h2_c1_run (c=c@entry=0x77cfa5e3f350) at h2_c1.c:135
+#6  0x000077cfc9b626df in h2_c1_hook_process_connection (c=0x77cfa5e3f350) at h2_c1.c:309
+#7  0x00000000004cd557 in ap_run_process_connection (c=c@entry=0x77cfa5e3f350) at connection.c:42
+#8  0x000077cfca1d6ca1 in process_socket (thd=thd@entry=0x77cfb88f3548, p=<optimized out>, sock=0x77cfa5e3f0a0, cs=0x77cfa5e3f2a0, my_child_num=my_child_num@entry=0, my_thread_num=my_thread_num@entry=1) at event.c:1098
+#9  0x000077cfca1d8a00 in worker_thread (thd=<optimized out>, dummy=<optimized out>) at event.c:2252
+#10 0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#11 0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#12 0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 35 (Thread 0x77cfb80b46c0 (LWP 60) "httpd"):
+#0  ssl_filter_io_shutdown (filter_ctx=filter_ctx@entry=0x77cfb88e0740, c=0x77cfb88e0350, abortive=abortive@entry=0) at ssl_engine_io.c:1061
+#1  0x000077cfc9fa0e93 in ssl_io_filter_output (f=<optimized out>, bb=<optimized out>) at ssl_engine_io.c:1970
+#2  0x000000000045f894 in ap_pass_brigade (next=<optimized out>, bb=bb@entry=0x77cfa749b030) at util_filter.c:591
+#3  0x000077cfc9f98821 in ssl_io_filter_coalesce (f=<optimized out>, bb=<optimized out>) at ssl_engine_io.c:1927
+#4  0x000000000045f894 in ap_pass_brigade (next=<optimized out>, bb=bb@entry=0x77cfa749b030) at util_filter.c:591
+#5  0x00000000004cdc60 in ap_shutdown_conn (c=c@entry=0x77cfb88e0350, flush=flush@entry=1) at connection.c:88
+#6  0x00000000004cddb8 in ap_flush_conn (c=c@entry=0x77cfb88e0350) at connection.c:95
+#7  0x00000000004cde5b in ap_start_lingering_close (c=0x77cfb88e0350) at connection.c:137
+#8  0x000077cfca1cdb64 in process_lingering_close (cs=cs@entry=0x77cfb88e02a0) at event.c:1557
+#9  0x000077cfca1d74ca in process_socket (thd=thd@entry=0x77cfb88f3508, p=<optimized out>, sock=<optimized out>, cs=0x77cfb88e02a0, my_child_num=my_child_num@entry=0, my_thread_num=my_thread_num@entry=0) at event.c:1296
+#10 0x000077cfca1d8a00 in worker_thread (thd=<optimized out>, dummy=<optimized out>) at event.c:2252
+#11 0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#12 0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#13 0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 33 (Thread 0x77cfb91046c0 (LWP 58) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfca1209cc) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfca1209cc, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfca1209cc, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfca1201c8, cond=0x77cfca1209a8) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfca1209a8, mutex=0x77cfca1201c8) at ./nptl/pthread_cond_wait.c:458
+#5  0x000077cfc9bc7120 in slot_run (thread=<optimized out>, wctx=0x77cfca11dad0) at h2_workers.c:340
+#6  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#7  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#8  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 32 (Thread 0x77cfb99256c0 (LWP 57) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfca120970) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfca120970, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfca120970, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfca1201c8, cond=0x77cfca120950) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfca120950, mutex=0x77cfca1201c8) at ./nptl/pthread_cond_wait.c:458
+#5  0x000077cfc9bc7120 in slot_run (thread=<optimized out>, wctx=0x77cfca11da78) at h2_workers.c:340
+#6  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#7  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#8  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 31 (Thread 0x77cfba1466c0 (LWP 56) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfca12091c) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfca12091c, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfca12091c, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfca1201c8, cond=0x77cfca1208f8) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfca1208f8, mutex=0x77cfca1201c8) at ./nptl/pthread_cond_wait.c:458
+#5  0x000077cfc9bc7120 in slot_run (thread=<optimized out>, wctx=0x77cfca11da20) at h2_workers.c:340
+#6  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#7  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#8  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 30 (Thread 0x77cfba9676c0 (LWP 55) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfca1208c4) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfca1208c4, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfca1208c4, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfca1201c8, cond=0x77cfca1208a0) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfca1208a0, mutex=0x77cfca1201c8) at ./nptl/pthread_cond_wait.c:458
+#5  0x000077cfc9bc7120 in slot_run (thread=<optimized out>, wctx=0x77cfca11d9c8) at h2_workers.c:340
+#6  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#7  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#8  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 29 (Thread 0x77cfbb1886c0 (LWP 54) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfca12086c) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfca12086c, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfca12086c, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfca1201c8, cond=0x77cfca120848) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfca120848, mutex=0x77cfca1201c8) at ./nptl/pthread_cond_wait.c:458
+#5  0x000077cfc9bc7120 in slot_run (thread=<optimized out>, wctx=0x77cfca11d970) at h2_workers.c:340
+#6  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#7  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#8  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 28 (Thread 0x77cfbb9a96c0 (LWP 53) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfca120814) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfca120814, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfca120814, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfca1201c8, cond=0x77cfca1207f0) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfca1207f0, mutex=0x77cfca1201c8) at ./nptl/pthread_cond_wait.c:458
+#5  0x000077cfc9bc7120 in slot_run (thread=<optimized out>, wctx=0x77cfca11d918) at h2_workers.c:340
+#6  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#7  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#8  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 27 (Thread 0x77cfbc1ca6c0 (LWP 52) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfca1207bc) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfca1207bc, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfca1207bc, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfca1201c8, cond=0x77cfca120798) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfca120798, mutex=0x77cfca1201c8) at ./nptl/pthread_cond_wait.c:458
+#5  0x000077cfc9bc7120 in slot_run (thread=<optimized out>, wctx=0x77cfca11d8c0) at h2_workers.c:340
+#6  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#7  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#8  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 26 (Thread 0x77cfbc9eb6c0 (LWP 51) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfca120764) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfca120764, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfca120764, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfca1201c8, cond=0x77cfca120740) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfca120740, mutex=0x77cfca1201c8) at ./nptl/pthread_cond_wait.c:458
+#5  0x000077cfc9bc7120 in slot_run (thread=<optimized out>, wctx=0x77cfca11d868) at h2_workers.c:340
+#6  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#7  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#8  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 25 (Thread 0x77cfbd20c6c0 (LWP 50) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfca12070c) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfca12070c, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfca12070c, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfca1201c8, cond=0x77cfca1206e8) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfca1206e8, mutex=0x77cfca1201c8) at ./nptl/pthread_cond_wait.c:458
+#5  0x000077cfc9bc7120 in slot_run (thread=<optimized out>, wctx=0x77cfca11d810) at h2_workers.c:340
+#6  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#7  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#8  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 24 (Thread 0x77cfbda2d6c0 (LWP 49) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfca1206b4) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfca1206b4, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfca1206b4, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfca1201c8, cond=0x77cfca120690) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfca120690, mutex=0x77cfca1201c8) at ./nptl/pthread_cond_wait.c:458
+#5  0x000077cfc9bc7120 in slot_run (thread=<optimized out>, wctx=0x77cfca11d7b8) at h2_workers.c:340
+#6  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#7  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#8  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 23 (Thread 0x77cfbe24e6c0 (LWP 48) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfca12065c) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfca12065c, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfca12065c, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfca1201c8, cond=0x77cfca120638) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfca120638, mutex=0x77cfca1201c8) at ./nptl/pthread_cond_wait.c:458
+#5  0x000077cfc9bc7120 in slot_run (thread=<optimized out>, wctx=0x77cfca11d760) at h2_workers.c:340
+#6  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#7  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#8  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 22 (Thread 0x77cfbea6f6c0 (LWP 47) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfca120604) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfca120604, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfca120604, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfca1201c8, cond=0x77cfca1205e0) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfca1205e0, mutex=0x77cfca1201c8) at ./nptl/pthread_cond_wait.c:458
+#5  0x000077cfc9bc7120 in slot_run (thread=<optimized out>, wctx=0x77cfca11d708) at h2_workers.c:340
+#6  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#7  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#8  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 21 (Thread 0x77cfbf2906c0 (LWP 46) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfca1205ac) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfca1205ac, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfca1205ac, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfca1201c8, cond=0x77cfca120588) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfca120588, mutex=0x77cfca1201c8) at ./nptl/pthread_cond_wait.c:458
+#5  0x000077cfc9bc7120 in slot_run (thread=<optimized out>, wctx=0x77cfca11d6b0) at h2_workers.c:340
+#6  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#7  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#8  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 20 (Thread 0x77cfbfab16c0 (LWP 45) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfca120554) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfca120554, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfca120554, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfca1201c8, cond=0x77cfca120530) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfca120530, mutex=0x77cfca1201c8) at ./nptl/pthread_cond_wait.c:458
+#5  0x000077cfc9bc7120 in slot_run (thread=<optimized out>, wctx=0x77cfca11d658) at h2_workers.c:340
+#6  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#7  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#8  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 19 (Thread 0x77cfc02d26c0 (LWP 44) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfca1204f8) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfca1204f8, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfca1204f8, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfca1201c8, cond=0x77cfca1204d8) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfca1204d8, mutex=0x77cfca1201c8) at ./nptl/pthread_cond_wait.c:458
+#5  0x000077cfc9bc7120 in slot_run (thread=<optimized out>, wctx=0x77cfca11d600) at h2_workers.c:340
+#6  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#7  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#8  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 18 (Thread 0x77cfc0af36c0 (LWP 43) "httpd"):
+#0  ___pthread_rwlock_init (rwlock=0x606001109c60, attr=0x0) at ./nptl/pthread_rwlock_init.c:46
+#1  0x000077cfc8db7251 in CRYPTO_THREAD_lock_new () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#2  0x000077cfc8c7e86c in BIO_new_ex () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#3  0x000077cfc9fc6d51 in modssl_ASN1_STRING_convert (p=p@entry=0x77cfa5d9e028, asn1str=0x603002872600, raw=raw@entry=0) at ssl_util_ssl.c:210
+#4  0x000077cfc9fc7015 in modssl_X509_getSAN (p=p@entry=0x77cfa5d9e028, x509=x509@entry=0x613000170100, type=type@entry=2, onf=onf@entry=0x0, idx=idx@entry=-1, entries=entries@entry=0x77cfc0af29a0) at ssl_util_ssl.c:325
+#5  0x000077cfc9fbe71b in modssl_var_extract_san_entries (t=t@entry=0x77cfa5d9e8e0, ssl=ssl@entry=0x624000262100, p=0x77cfa5d9e028) at ssl_engine_vars.c:1024
+#6  0x000077cfc9faf007 in ssl_hook_Fixup (r=0x77cfa5d9e0a0) at ssl_engine_kernel.c:1386
+#7  0x00000000004941f5 in ap_run_fixups (r=r@entry=0x77cfa5d9e0a0) at request.c:86
+#8  0x000000000049cd80 in ap_process_request_internal (r=r@entry=0x77cfa5d9e0a0) at request.c:416
+#9  0x00000000004f030c in ap_process_async_request (r=r@entry=0x77cfa5d9e0a0) at http_request.c:450
+#10 0x00000000004f05a1 in ap_process_request (r=r@entry=0x77cfa5d9e0a0) at http_request.c:487
+#11 0x000077cfc9b6d98f in c2_process (c=0x77cfa5da40a0, conn_ctx=0x77cfa5da43b8) at h2_c2.c:797
+#12 h2_c2_hook_process (c=0x77cfa5da40a0) at h2_c2.c:914
+#13 0x00000000004cd557 in ap_run_process_connection (c=c@entry=0x77cfa5da40a0) at connection.c:42
+#14 0x000077cfc9b6ef77 in h2_c2_process (c2=c2@entry=0x77cfa5da40a0, thread=thread@entry=0x77cfc0b040b0, worker_id=<optimized out>) at h2_c2.c:722
+#15 0x000077cfc9bc7af4 in slot_run (thread=<optimized out>, wctx=0x77cfca11d5a8) at h2_workers.c:299
+#16 0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#17 0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#18 0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 17 (Thread 0x77cfc13146c0 (LWP 42) "httpd"):
+#0  __memset_avx2_unaligned_erms () at ../sysdeps/x86_64/multiarch/memset-vec-unaligned-erms.S:175
+#1  0x000077cfcac073c4 in __asan::Allocator::Allocate (this=this@entry=0x77cfcad17dc0 <__asan::instance>, size=<optimized out>, size@entry=56, alignment=<optimized out>, alignment@entry=8, stack=stack@entry=0x77cfc1313010, alloc_type=alloc_type@entry=__asan::FROM_MALLOC, can_fill=can_fill@entry=true) at ../../../../src/libsanitizer/asan/asan_allocator.cpp:598
+#2  0x000077cfcac03a9b in __asan::asan_malloc (size=size@entry=56, stack=stack@entry=0x77cfc1313010) at ../../../../src/libsanitizer/asan/asan_allocator.cpp:964
+#3  0x000077cfcac9499f in __interceptor_malloc (size=56) at ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:70
+#4  0x000077cfc8daa7a9 in CRYPTO_zalloc () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#5  0x000077cfc8db723f in CRYPTO_THREAD_lock_new () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#6  0x000077cfc8c7e86c in BIO_new_ex () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#7  0x000077cfc9fc6d51 in modssl_ASN1_STRING_convert (p=p@entry=0x77cfa5dac028, asn1str=0x60300283c030, raw=raw@entry=0) at ssl_util_ssl.c:210
+#8  0x000077cfc9fc7015 in modssl_X509_getSAN (p=p@entry=0x77cfa5dac028, x509=x509@entry=0x613000170100, type=type@entry=2, onf=onf@entry=0x0, idx=idx@entry=-1, entries=entries@entry=0x77cfc13139a0) at ssl_util_ssl.c:325
+#9  0x000077cfc9fbe71b in modssl_var_extract_san_entries (t=t@entry=0x77cfa5dac8e0, ssl=ssl@entry=0x624000262100, p=0x77cfa5dac028) at ssl_engine_vars.c:1024
+#10 0x000077cfc9faf007 in ssl_hook_Fixup (r=0x77cfa5dac0a0) at ssl_engine_kernel.c:1386
+#11 0x00000000004941f5 in ap_run_fixups (r=r@entry=0x77cfa5dac0a0) at request.c:86
+#12 0x000000000049cd80 in ap_process_request_internal (r=r@entry=0x77cfa5dac0a0) at request.c:416
+#13 0x00000000004f030c in ap_process_async_request (r=r@entry=0x77cfa5dac0a0) at http_request.c:450
+#14 0x00000000004f05a1 in ap_process_request (r=r@entry=0x77cfa5dac0a0) at http_request.c:487
+#15 0x000077cfc9b6d98f in c2_process (c=0x77cfa5db20a0, conn_ctx=0x77cfa5db23b8) at h2_c2.c:797
+#16 h2_c2_hook_process (c=0x77cfa5db20a0) at h2_c2.c:914
+#17 0x00000000004cd557 in ap_run_process_connection (c=c@entry=0x77cfa5db20a0) at connection.c:42
+#18 0x000077cfc9b6ef77 in h2_c2_process (c2=c2@entry=0x77cfa5db20a0, thread=thread@entry=0x77cfc13250b0, worker_id=<optimized out>) at h2_c2.c:722
+#19 0x000077cfc9bc7af4 in slot_run (thread=<optimized out>, wctx=0x77cfca11d550) at h2_workers.c:299
+
+Thread 16 (Thread 0x77cfc1b356c0 (LWP 41) "httpd"):
+#0  0x000077cfcaca06e3 in __sanitizer::BufferedStackTrace::UnwindImpl (this=this@entry=0x77cfc1b34010, pc=<optimized out>, bp=bp@entry=131734191687760, context=context@entry=0x0, request_fast=<optimized out>, request_fast@entry=true, max_depth=max_depth@entry=30) at ../../../../src/libsanitizer/asan/asan_stack.cpp:79
+#1  0x000077cfcac936cf in __sanitizer::BufferedStackTrace::Unwind (max_depth=30, request_fast=true, context=0x0, bp=131734191687760, pc=<optimized out>, this=0x77cfc1b34010) at ../../../../src/libsanitizer/sanitizer_common/sanitizer_stacktrace.h:131
+#2  __interceptor_free (ptr=0x6020033571f0) at ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:52
+#3  0x000077cfc8c73a0e in ?? () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#4  0x000077cfc8c73bd5 in ASN1_item_free () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#5  0x000077cfc8e274c0 in OPENSSL_sk_pop_free () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#6  0x000077cfc9fc7347 in modssl_X509_getSAN (p=p@entry=0x77cfa5dc8028, x509=x509@entry=0x613000170100, type=type@entry=2, onf=onf@entry=0x0, idx=idx@entry=-1, entries=entries@entry=0x77cfc1b349a0) at ssl_util_ssl.c:356
+#7  0x000077cfc9fbe71b in modssl_var_extract_san_entries (t=t@entry=0x77cfa5dc88e0, ssl=ssl@entry=0x624000262100, p=0x77cfa5dc8028) at ssl_engine_vars.c:1024
+#8  0x000077cfc9faf007 in ssl_hook_Fixup (r=0x77cfa5dc80a0) at ssl_engine_kernel.c:1386
+#9  0x00000000004941f5 in ap_run_fixups (r=r@entry=0x77cfa5dc80a0) at request.c:86
+#10 0x000000000049cd80 in ap_process_request_internal (r=r@entry=0x77cfa5dc80a0) at request.c:416
+#11 0x00000000004f030c in ap_process_async_request (r=r@entry=0x77cfa5dc80a0) at http_request.c:450
+#12 0x00000000004f05a1 in ap_process_request (r=r@entry=0x77cfa5dc80a0) at http_request.c:487
+#13 0x000077cfc9b6d98f in c2_process (c=0x77cfa5dce0a0, conn_ctx=0x77cfa5dce3b8) at h2_c2.c:797
+#14 h2_c2_hook_process (c=0x77cfa5dce0a0) at h2_c2.c:914
+#15 0x00000000004cd557 in ap_run_process_connection (c=c@entry=0x77cfa5dce0a0) at connection.c:42
+#16 0x000077cfc9b6ef77 in h2_c2_process (c2=c2@entry=0x77cfa5dce0a0, thread=thread@entry=0x77cfc1b460b0, worker_id=<optimized out>) at h2_c2.c:722
+#17 0x000077cfc9bc7af4 in slot_run (thread=<optimized out>, wctx=0x77cfca11d4f8) at h2_workers.c:299
+#18 0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#19 0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+
+Thread 15 (Thread 0x77cfc23566c0 (LWP 40) "httpd"):
+#0  __sanitizer::RunFreeHooks (ptr=ptr@entry=0x602003387490) at ../../../../src/libsanitizer/sanitizer_common/sanitizer_common.cpp:312
+#1  0x000077cfcac048ab in __asan::Allocator::Deallocate (alloc_type=__asan::FROM_MALLOC, stack=0x77cfc2354f80, delete_alignment=0, delete_size=0, ptr=0x602003387490, this=0x77cfcad17dc0 <__asan::instance>) at ../../../../src/libsanitizer/asan/asan_allocator.cpp:692
+#2  __asan::asan_free (ptr=ptr@entry=0x602003387490, stack=stack@entry=0x77cfc2354f80, alloc_type=alloc_type@entry=__asan::FROM_MALLOC) at ../../../../src/libsanitizer/asan/asan_allocator.cpp:955
+#3  0x000077cfcac9367f in __interceptor_free (ptr=0x602003387490) at ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:53
+#4  0x000077cfc8c67405 in ?? () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#5  0x000077cfc8c73857 in ?? () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#6  0x000077cfc8c73cc3 in ?? () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#7  0x000077cfc8c73ba1 in ?? () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#8  0x000077cfc8c73bd5 in ASN1_item_free () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#9  0x000077cfc8e274c0 in OPENSSL_sk_pop_free () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#10 0x000077cfc9fc7347 in modssl_X509_getSAN (p=p@entry=0x77cfa5dba028, x509=x509@entry=0x613000170100, type=type@entry=2, onf=onf@entry=0x0, idx=idx@entry=-1, entries=entries@entry=0x77cfc23559a0) at ssl_util_ssl.c:356
+#11 0x000077cfc9fbe71b in modssl_var_extract_san_entries (t=t@entry=0x77cfa5dba8e0, ssl=ssl@entry=0x624000262100, p=0x77cfa5dba028) at ssl_engine_vars.c:1024
+#12 0x000077cfc9faf007 in ssl_hook_Fixup (r=0x77cfa5dba0a0) at ssl_engine_kernel.c:1386
+#13 0x00000000004941f5 in ap_run_fixups (r=r@entry=0x77cfa5dba0a0) at request.c:86
+#14 0x000000000049cd80 in ap_process_request_internal (r=r@entry=0x77cfa5dba0a0) at request.c:416
+#15 0x00000000004f030c in ap_process_async_request (r=r@entry=0x77cfa5dba0a0) at http_request.c:450
+#16 0x00000000004f05a1 in ap_process_request (r=r@entry=0x77cfa5dba0a0) at http_request.c:487
+#17 0x000077cfc9b6d98f in c2_process (c=0x77cfa5dc20a0, conn_ctx=0x77cfa5dc23b8) at h2_c2.c:797
+#18 h2_c2_hook_process (c=0x77cfa5dc20a0) at h2_c2.c:914
+#19 0x00000000004cd557 in ap_run_process_connection (c=c@entry=0x77cfa5dc20a0) at connection.c:42
+
+Thread 14 (Thread 0x77cfc2b696c0 (LWP 39) "httpd"):
+#0  0x000077cfcacb5afb in __sanitizer::StackDepotBase<__sanitizer::StackDepotNode, 1, 20>::Put (this=this@entry=0x77cfcae3b420 <__sanitizer::theDepot>, args=..., inserted=inserted@entry=0x0) at ../../../../src/libsanitizer/sanitizer_common/sanitizer_stackdepotbase.h:124
+#1  0x000077cfcacb54c8 in __sanitizer::StackDepotPut (stack=...) at ../../../../src/libsanitizer/sanitizer_common/sanitizer_stackdepot.cpp:100
+#2  0x000077cfcac043f8 in __asan::Allocator::QuarantineChunk (this=this@entry=0x77cfcad17dc0 <__asan::instance>, m=m@entry=0x6030027208b0, stack=stack@entry=0x77cfc2b67fa0, ptr=0x6030027208c0) at ../../../../src/libsanitizer/asan/asan_allocator.cpp:639
+#3  0x000077cfcac04942 in __asan::Allocator::Deallocate (alloc_type=__asan::FROM_MALLOC, stack=0x77cfc2b67fa0, delete_alignment=0, delete_size=0, ptr=0x6030027208c0, this=0x77cfcad17dc0 <__asan::instance>) at ../../../../src/libsanitizer/asan/asan_allocator.cpp:713
+#4  0x000077cfcac9367f in __interceptor_free (ptr=0x6030027208c0) at ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:53
+#5  0x000077cfc8c73857 in ?? () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#6  0x000077cfc8c73cc3 in ?? () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#7  0x000077cfc8c73ba1 in ?? () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#8  0x000077cfc8c73bd5 in ASN1_item_free () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#9  0x000077cfc8e274c0 in OPENSSL_sk_pop_free () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#10 0x000077cfc9fc7347 in modssl_X509_getSAN (p=p@entry=0x77cfa5de4028, x509=x509@entry=0x613000170100, type=type@entry=2, onf=onf@entry=0x0, idx=idx@entry=-1, entries=entries@entry=0x77cfc2b689a0) at ssl_util_ssl.c:356
+#11 0x000077cfc9fbe71b in modssl_var_extract_san_entries (t=t@entry=0x77cfa5de48e0, ssl=ssl@entry=0x624000262100, p=0x77cfa5de4028) at ssl_engine_vars.c:1024
+#12 0x000077cfc9faf007 in ssl_hook_Fixup (r=0x77cfa5de40a0) at ssl_engine_kernel.c:1386
+#13 0x00000000004941f5 in ap_run_fixups (r=r@entry=0x77cfa5de40a0) at request.c:86
+#14 0x000000000049cd80 in ap_process_request_internal (r=r@entry=0x77cfa5de40a0) at request.c:416
+#15 0x00000000004f030c in ap_process_async_request (r=r@entry=0x77cfa5de40a0) at http_request.c:450
+#16 0x00000000004f05a1 in ap_process_request (r=r@entry=0x77cfa5de40a0) at http_request.c:487
+#17 0x000077cfc9b6d98f in c2_process (c=0x77cfa5dea0a0, conn_ctx=0x77cfa5dea3b8) at h2_c2.c:797
+#18 h2_c2_hook_process (c=0x77cfa5dea0a0) at h2_c2.c:914
+#19 0x00000000004cd557 in ap_run_process_connection (c=c@entry=0x77cfa5dea0a0) at connection.c:42
+
+Thread 13 (Thread 0x77cfc336a6c0 (LWP 38) "httpd"):
+#0  0x000077cfc8c7f2b5 in BIO_ctrl () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#1  0x000077cfc9fc6cc0 in modssl_bio_free_read (p=p@entry=0x77cfa5dd8028, bio=bio@entry=0x60d0024ddd00) at ssl_util_ssl.c:190
+#2  0x000077cfc9fc6d7e in modssl_ASN1_STRING_convert (p=p@entry=0x77cfa5dd8028, asn1str=0x6030028152d0, raw=raw@entry=0) at ssl_util_ssl.c:217
+#3  0x000077cfc9fc7015 in modssl_X509_getSAN (p=p@entry=0x77cfa5dd8028, x509=x509@entry=0x613000170100, type=type@entry=2, onf=onf@entry=0x0, idx=idx@entry=-1, entries=entries@entry=0x77cfc33699a0) at ssl_util_ssl.c:325
+#4  0x000077cfc9fbe71b in modssl_var_extract_san_entries (t=t@entry=0x77cfa5dd88e0, ssl=ssl@entry=0x624000262100, p=0x77cfa5dd8028) at ssl_engine_vars.c:1024
+#5  0x000077cfc9faf007 in ssl_hook_Fixup (r=0x77cfa5dd80a0) at ssl_engine_kernel.c:1386
+#6  0x00000000004941f5 in ap_run_fixups (r=r@entry=0x77cfa5dd80a0) at request.c:86
+#7  0x000000000049cd80 in ap_process_request_internal (r=r@entry=0x77cfa5dd80a0) at request.c:416
+#8  0x00000000004f030c in ap_process_async_request (r=r@entry=0x77cfa5dd80a0) at http_request.c:450
+#9  0x00000000004f05a1 in ap_process_request (r=r@entry=0x77cfa5dd80a0) at http_request.c:487
+#10 0x000077cfc9b6d98f in c2_process (c=0x77cfa5dde0a0, conn_ctx=0x77cfa5dde3b8) at h2_c2.c:797
+#11 h2_c2_hook_process (c=0x77cfa5dde0a0) at h2_c2.c:914
+#12 0x00000000004cd557 in ap_run_process_connection (c=c@entry=0x77cfa5dde0a0) at connection.c:42
+#13 0x000077cfc9b6ef77 in h2_c2_process (c2=c2@entry=0x77cfa5dde0a0, thread=thread@entry=0x77cfc993e0b0, worker_id=<optimized out>) at h2_c2.c:722
+#14 0x000077cfc9bc7af4 in slot_run (thread=<optimized out>, wctx=0x77cfca11d3f0) at h2_workers.c:299
+#15 0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#16 0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#17 0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 12 (Thread 0x77cfc3b6b6c0 (LWP 37) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfca11ffc4) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfca11ffc4, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfca11ffc4, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfca1201c8, cond=0x77cfca11ffa0) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfca11ffa0, mutex=0x77cfca1201c8) at ./nptl/pthread_cond_wait.c:458
+#5  0x000077cfc9bc7120 in slot_run (thread=<optimized out>, wctx=0x77cfca11d398) at h2_workers.c:340
+#6  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#7  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#8  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 11 (Thread 0x77cfc436c6c0 (LWP 36) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfca11ff6c) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfca11ff6c, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfca11ff6c, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfca1201c8, cond=0x77cfca11ff48) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfca11ff48, mutex=0x77cfca1201c8) at ./nptl/pthread_cond_wait.c:458
+#5  0x000077cfc9bc7120 in slot_run (thread=<optimized out>, wctx=0x77cfca11d340) at h2_workers.c:340
+#6  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#7  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#8  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 10 (Thread 0x77cfc4b6d6c0 (LWP 35) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfca11ff14) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfca11ff14, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfca11ff14, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfca1201c8, cond=0x77cfca11fef0) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfca11fef0, mutex=0x77cfca1201c8) at ./nptl/pthread_cond_wait.c:458
+#5  0x000077cfc9bc7120 in slot_run (thread=<optimized out>, wctx=0x77cfca11d2e8) at h2_workers.c:340
+#6  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#7  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#8  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 9 (Thread 0x77cfc536e6c0 (LWP 34) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfca11febc) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfca11febc, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfca11febc, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfca1201c8, cond=0x77cfca11fe98) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfca11fe98, mutex=0x77cfca1201c8) at ./nptl/pthread_cond_wait.c:458
+#5  0x000077cfc9bc7120 in slot_run (thread=<optimized out>, wctx=0x77cfca11d290) at h2_workers.c:340
+#6  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#7  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#8  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 8 (Thread 0x77cfc5b6f6c0 (LWP 33) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfca11fe64) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfca11fe64, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfca11fe64, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfca1201c8, cond=0x77cfca11fe40) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfca11fe40, mutex=0x77cfca1201c8) at ./nptl/pthread_cond_wait.c:458
+#5  0x000077cfc9bc7120 in slot_run (thread=<optimized out>, wctx=0x77cfca11d238) at h2_workers.c:340
+#6  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#7  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#8  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 7 (Thread 0x77cfc63706c0 (LWP 32) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfca11fe0c) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfca11fe0c, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfca11fe0c, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfca1201c8, cond=0x77cfca11fde8) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfca11fde8, mutex=0x77cfca1201c8) at ./nptl/pthread_cond_wait.c:458
+#5  0x000077cfc9bc7120 in slot_run (thread=<optimized out>, wctx=0x77cfca11d1e0) at h2_workers.c:340
+#6  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#7  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#8  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 6 (Thread 0x77cfc6b716c0 (LWP 31) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfca11fdb4) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfca11fdb4, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfca11fdb4, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfca1201c8, cond=0x77cfca11fd90) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfca11fd90, mutex=0x77cfca1201c8) at ./nptl/pthread_cond_wait.c:458
+#5  0x000077cfc9bc7120 in slot_run (thread=<optimized out>, wctx=0x77cfca11d188) at h2_workers.c:340
+#6  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#7  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#8  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 5 (Thread 0x77cfc73726c0 (LWP 30) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfca11fd5c) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfca11fd5c, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfca11fd5c, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfca1201c8, cond=0x77cfca11fd38) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfca11fd38, mutex=0x77cfca1201c8) at ./nptl/pthread_cond_wait.c:458
+#5  0x000077cfc9bc7120 in slot_run (thread=<optimized out>, wctx=0x77cfca11d130) at h2_workers.c:340
+#6  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#7  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#8  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 4 (Thread 0x77cfc7b736c0 (LWP 29) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfca11fd04) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfca11fd04, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfca11fd04, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfca1201c8, cond=0x77cfca11fce0) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfca11fce0, mutex=0x77cfca1201c8) at ./nptl/pthread_cond_wait.c:458
+#5  0x000077cfc9bc7120 in slot_run (thread=<optimized out>, wctx=0x77cfca11d0d8) at h2_workers.c:340
+#6  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#7  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#8  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 3 (Thread 0x77cfc83746c0 (LWP 28) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfca11fcac) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfca11fcac, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfca11fcac, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfca1201c8, cond=0x77cfca11fc88) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfca11fc88, mutex=0x77cfca1201c8) at ./nptl/pthread_cond_wait.c:458
+#5  0x000077cfc9bc7120 in slot_run (thread=<optimized out>, wctx=0x77cfca11d080) at h2_workers.c:340
+#6  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#7  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#8  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 2 (Thread 0x77cfc8b756c0 (LWP 27) "httpd"):
+#0  __futex_abstimed_wait_common64 (private=0, cancel=true, abstime=0x0, op=393, expected=0, futex_word=0x77cfca11fc54) at ./nptl/futex-internal.c:57
+#1  __futex_abstimed_wait_common (futex_word=futex_word@entry=0x77cfca11fc54, expected=0, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0, cancel=cancel@entry=true) at ./nptl/futex-internal.c:87
+#2  0x000077cfca97ab9b in __GI___futex_abstimed_wait_cancelable64 (futex_word=futex_word@entry=0x77cfca11fc54, expected=<optimized out>, clockid=clockid@entry=0, abstime=abstime@entry=0x0, private=private@entry=0) at ./nptl/futex-internal.c:139
+#3  0x000077cfca97cf2c in __pthread_cond_wait_common (abstime=0x0, clockid=0, mutex=0x77cfca1201c8, cond=0x77cfca11fc30) at ./nptl/pthread_cond_wait.c:426
+#4  ___pthread_cond_wait (cond=0x77cfca11fc30, mutex=0x77cfca1201c8) at ./nptl/pthread_cond_wait.c:458
+#5  0x000077cfc9bc7120 in slot_run (thread=<optimized out>, wctx=0x77cfca11d028) at h2_workers.c:340
+#6  0x000000000044cb34 in thread_start (thread=<optimized out>, data=<optimized out>) at util.c:3198
+#7  0x000077cfca97d915 in start_thread (arg=<optimized out>) at ./nptl/pthread_create.c:442
+#8  0x000077cfca9fd270 in clone () at ../sysdeps/unix/sysv/linux/x86_64/clone.S:100
+
+Thread 1 (Thread 0x77cfca77a800 (LWP 24) "httpd"):
+#0  0x000077cfca931c82 in __GI___sigtimedwait (set=set@entry=0x7ffc0c6afff0, info=info@entry=0x7ffc0c6af6d0, timeout=timeout@entry=0x0) at ../sysdeps/unix/sysv/linux/sigtimedwait.c:31
+#1  0x000077cfca93139c in __GI___sigwait (set=0x7ffc0c6afff0, sig=0x7ffc0c6affec) at ../sysdeps/unix/sysv/linux/sigwait.c:28
+#2  0x000077cfcac5eff2 in __interceptor_sigwait (set=0x7ffc0c6afff0, sig=0x7ffc0c6affec) at ../../../../src/libsanitizer/sanitizer_common/sanitizer_common_interceptors.inc:4107
+#3  0x000077cfcab038e3 in apr_signal_thread () from /lib/x86_64-linux-gnu/libapr-1.so.0
+#4  0x000077cfca1cf3ca in child_main (child_num_arg=child_num_arg@entry=0, child_bucket=child_bucket@entry=0) at event.c:2736
+#5  0x000077cfca1cfabe in make_child (s=0x77cfca1f0170, slot=slot@entry=0, bucket=0) at event.c:2834
+#6  0x000077cfca1cfbe2 in startup_children (number_to_start=number_to_start@entry=1) at event.c:2899
+#7  0x000077cfca1d01d3 in event_run (_pconf=<optimized out>, plog=0x77cfca1ec028, s=0x77cfca1f0170) at event.c:3312
+#8  0x000000000045b30c in ap_run_mpm (pconf=pconf@entry=0x77cfca21a028, plog=0x77cfca1ec028, s=0x77cfca1f0170) at mpm_common.c:95
+#9  0x000000000044733c in main (argc=<optimized out>, argv=<optimized out>) at main.c:843
+[Inferior 1 (process 24) detached]

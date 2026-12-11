@@ -1,0 +1,68 @@
+SUSPENDED requests bypass h2_workers_join (new finding, not the SSL ordering)
+
+Hypothesis
+----------
+A request that returns SUSPENDED stops the core request processing early.
+ap_process_async_request() returns before ap_process_request_after_handler(),
+so the h2 worker returns from h2_c2_process(), conns_active is decremented,
+and h2_workers_join() no longer waits for that request.  The mplx/transit/c2
+pool tree (and the master connection pool with the SSL/SSLConnRec) can then be
+destroyed while the module still owns the suspended request_rec.  When the
+module later resumes and calls ap_process_request_after_handler(), it runs on
+freed request/connection/SSL memory.
+
+Test
+----
+No stock module in this build suspends client requests (mod_lua/mod_serf/
+mod_dialup are not built), so a probe module was built:
+  tools/mod_susp.c
+  * handler for "SetHandler susp-test": prints the request/pool/connection,
+    starts a detached thread, returns SUSPENDED;
+  * the thread sleeps 2 s, then calls ap_process_request_after_handler(r).
+Config: run/config_susp/httpd.conf (event MPM, TLS :8443, Location /susp),
+module built into run/httpd-allmpm/modules/mod_susp.so.
+Client: client/susp_probe.py sends TLS+h2 GET /susp and closes the socket
+after 50 ms.
+
+Observed (evidence/suspended_request_bypass_error_log.txt):
+
+  susp: handler SUSPENDED r=0x78ec2ecda0a0 pool=0x78ec2ecda028
+       conn=0x78ec2ece00a0
+  susp: resume thread armed r=0x78ec2ecda0a0 pool=0x78ec2ecda028
+  [ssl:info] SSL input filter read failed (client reset)
+  susp: resuming r=0x78ec2ecda0a0 pool=(nil) conn=(nil)
+  [core:notice] child pid 10 exit signal Segmentation Fault (11)
+
+The request_rec memory was reclaimed/zeroed by the time the module resumed
+(r->pool and r->connection read back NULL), and the resumed
+ap_process_request_after_handler() crashed the child.
+
+Why ASan did not report
+-----------------------
+The APR allocator keeps destroyed memnodes on its own free lists (up to
+max_free) instead of calling free() immediately, so ASan's shadow memory is
+not poisoned for those nodes.  The module's read of r->pool succeeded and
+returned 0 (memory already reused), i.e. this is an APR-level UAF that ASan
+cannot see.  The subsequent crash is a null/wild-pointer dereference in the
+resumed core/log path.
+
+Relation to CVE-2026-130807
+---------------------------
+This is NOT the free-before-ssl_hook_Fixup ordering: the fixups (including
+ssl_hook_Fixup) run before the handler, so the SSL has already been used
+before the suspension.  The resumed after_handler() would run the access-log
+SSL variable lookup (ssl_var_lookup) on freed connection/SSL memory, but in
+this run the request_rec was already zeroed, so no controllable SSL pointer
+dereference was obtained.
+
+Conclusion
+----------
+* The h2_workers_join gate can be bypassed by a SUSPENDED request: the
+  suspended request is not counted, and its pool tree is torn down under it.
+* This yields a request-pool/connection UAF and a child SIGSEGV (DoS), not a
+  controllable SSL* free-before-use window.
+* A stock deployment would need a suspending module (e.g. mod_lua
+  coroutines) for an unauthenticated trigger; this build has none.
+* Turning it into RCE would require grooming the freed APR node with
+  attacker-controlled bytes before the resume, which this lab does not yet
+  have.

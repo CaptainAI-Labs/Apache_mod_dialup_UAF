@@ -1,0 +1,24 @@
+===== RCE proof (run httpd-rce11, standalone, no gdb) =====
+uid=33(www-data) gid=33(www-data) groups=33(www-data)
+Linux ac86bd1fb029 7.0.0-48-generic #48-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 13:12:37 UTC 2026 x86_64 GNU/Linux
+
+===== gdb run httpd-rce10: chain reached do_system =====
+CB baton=0x555555802590 bps=0x32363158 r=0x5555557db0f4 bb=0x5555557db0f4 rbytes=f4b07d5555550000
+COPY marker=0x5555557db8f4 base=0x5555557db0f4
+COPY marker=0x5555557dc30b base=0x5555557dbb0b
+warning: opening /proc/PID/mem file for lwp 103.103 failed: Permission denied (13)
+[Detaching after vfork from child process 103]
+
+Thread 40 "httpd" received signal SIGSEGV, Segmentation fault.
+0x00007ffff7697efa in h2_iq_shift (q=0x5555557d95b8) at h2_util.c:441
+441	    sid = q->elts[q->head];
+#0  0x00007ffff7697efa in h2_iq_shift (q=0x5555557d95b8) at h2_util.c:441
+#1  0x00007ffff768c652 in session_cleanup (session=session@entry=0x5555557d8ba0, trigger=trigger@entry=0x7ffff76a016e "pool cleanup") at h2_session.c:871
+#2  0x00007ffff768c7c3 in session_pool_cleanup (data=0x5555557ba4c0) at h2_session.c:909
+#3  0x00007ffff7edeaa7 in run_cleanups (cref=cref@entry=0x5555557d8b98) at memory/unix/apr_pools.c:2761
+#4  0x00007ffff7edf618 in apr_pool_destroy (pool=0x5555557d8b28) at memory/unix/apr_pools.c:1069
+#5  0x00007ffff7edf632 in apr_pool_destroy (pool=0x5555557ba198) at memory/unix/apr_pools.c:1079
+#6  0x00007ffff7edf632 in apr_pool_destroy (pool=0x5555555fe3c8) at memory/unix/apr_pools.c:1079
+#7  0x00007ffff7edf632 in apr_pool_destroy (pool=0x5555555fc3b8) at memory/unix/apr_pools.c:1079
+#8  0x00005555555cf10c in ap_terminate () at unixd.c:516
+#9  0x00007ffff7d1c55d in __run_exit_handlers (status=2, listp=0x7ffff7eb0820 <__exit_funcs>, run_list_atexit=run_list_atexit@entry=true, run_dtors=run_dtors@entry=true) at ./stdlib/exit.c:116

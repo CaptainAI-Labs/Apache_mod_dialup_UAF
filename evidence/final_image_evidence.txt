@@ -1,0 +1,5 @@
+=== final image calibration (gdb at first dialup_callback) ===
+
+=== final image PoC callback (manual run) ===
+DIALUP-HANDLER db=0x555555801d88 r=0x5555557fdf40 pool=0x5555557fdec8 bb=0x555555801db0 tmpbb=0x555555801df0
+DIALUP-CB db=0x555555801d88 r=0x5555557da7d4 bb=0x5555557da7d4 tmpbb=0x550034363158 bps=842412376

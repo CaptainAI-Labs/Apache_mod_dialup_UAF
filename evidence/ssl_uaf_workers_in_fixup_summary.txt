@@ -1,0 +1,81 @@
+Threads inside ssl_hook_Fixup -> modssl_var_extract_san_entries at the
+moment the master connection enters ssl_filter_io_shutdown()
+(httpd 2.4.71, TLS+h2, malformed TLS record). Each frame holds ssl=0x...
+
+Thread 18 (Thread 0x77cfc0af36c0 (LWP 43) "httpd"):
+#0  ___pthread_rwlock_init (rwlock=0x606001109c60, attr=0x0) at ./nptl/pthread_rwlock_init.c:46
+#1  0x000077cfc8db7251 in CRYPTO_THREAD_lock_new () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#2  0x000077cfc8c7e86c in BIO_new_ex () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#3  0x000077cfc9fc6d51 in modssl_ASN1_STRING_convert (p=p@entry=0x77cfa5d9e028, asn1str=0x603002872600, raw=raw@entry=0) at ssl_util_ssl.c:210
+#4  0x000077cfc9fc7015 in modssl_X509_getSAN (p=p@entry=0x77cfa5d9e028, x509=x509@entry=0x613000170100, type=type@entry=2, onf=onf@entry=0x0, idx=idx@entry=-1, entries=entries@entry=0x77cfc0af29a0) at ssl_util_ssl.c:325
+#5  0x000077cfc9fbe71b in modssl_var_extract_san_entries (t=t@entry=0x77cfa5d9e8e0, ssl=ssl@entry=0x624000262100, p=0x77cfa5d9e028) at ssl_engine_vars.c:1024
+#6  0x000077cfc9faf007 in ssl_hook_Fixup (r=0x77cfa5d9e0a0) at ssl_engine_kernel.c:1386
+#7  0x00000000004941f5 in ap_run_fixups (r=r@entry=0x77cfa5d9e0a0) at request.c:86
+#8  0x000000000049cd80 in ap_process_request_internal (r=r@entry=0x77cfa5d9e0a0) at request.c:416
+#9  0x00000000004f030c in ap_process_async_request (r=r@entry=0x77cfa5d9e0a0) at http_request.c:450
+#10 0x00000000004f05a1 in ap_process_request (r=r@entry=0x77cfa5d9e0a0) at http_request.c:487
+
+Thread 17 (Thread 0x77cfc13146c0 (LWP 42) "httpd"):
+#0  __memset_avx2_unaligned_erms () at ../sysdeps/x86_64/multiarch/memset-vec-unaligned-erms.S:175
+#1  0x000077cfcac073c4 in __asan::Allocator::Allocate (this=this@entry=0x77cfcad17dc0 <__asan::instance>, size=<optimized out>, size@entry=56, alignment=<optimized out>, alignment@entry=8, stack=stack@entry=0x77cfc1313010, alloc_type=alloc_type@entry=__asan::FROM_MALLOC, can_fill=can_fill@entry=true) at ../../../../src/libsanitizer/asan/asan_allocator.cpp:598
+#2  0x000077cfcac03a9b in __asan::asan_malloc (size=size@entry=56, stack=stack@entry=0x77cfc1313010) at ../../../../src/libsanitizer/asan/asan_allocator.cpp:964
+#3  0x000077cfcac9499f in __interceptor_malloc (size=56) at ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:70
+#4  0x000077cfc8daa7a9 in CRYPTO_zalloc () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#5  0x000077cfc8db723f in CRYPTO_THREAD_lock_new () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#6  0x000077cfc8c7e86c in BIO_new_ex () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#7  0x000077cfc9fc6d51 in modssl_ASN1_STRING_convert (p=p@entry=0x77cfa5dac028, asn1str=0x60300283c030, raw=raw@entry=0) at ssl_util_ssl.c:210
+#8  0x000077cfc9fc7015 in modssl_X509_getSAN (p=p@entry=0x77cfa5dac028, x509=x509@entry=0x613000170100, type=type@entry=2, onf=onf@entry=0x0, idx=idx@entry=-1, entries=entries@entry=0x77cfc13139a0) at ssl_util_ssl.c:325
+#9  0x000077cfc9fbe71b in modssl_var_extract_san_entries (t=t@entry=0x77cfa5dac8e0, ssl=ssl@entry=0x624000262100, p=0x77cfa5dac028) at ssl_engine_vars.c:1024
+#10 0x000077cfc9faf007 in ssl_hook_Fixup (r=0x77cfa5dac0a0) at ssl_engine_kernel.c:1386
+
+Thread 16 (Thread 0x77cfc1b356c0 (LWP 41) "httpd"):
+#0  0x000077cfcaca06e3 in __sanitizer::BufferedStackTrace::UnwindImpl (this=this@entry=0x77cfc1b34010, pc=<optimized out>, bp=bp@entry=131734191687760, context=context@entry=0x0, request_fast=<optimized out>, request_fast@entry=true, max_depth=max_depth@entry=30) at ../../../../src/libsanitizer/asan/asan_stack.cpp:79
+#1  0x000077cfcac936cf in __sanitizer::BufferedStackTrace::Unwind (max_depth=30, request_fast=true, context=0x0, bp=131734191687760, pc=<optimized out>, this=0x77cfc1b34010) at ../../../../src/libsanitizer/sanitizer_common/sanitizer_stacktrace.h:131
+#2  __interceptor_free (ptr=0x6020033571f0) at ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:52
+#3  0x000077cfc8c73a0e in ?? () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#4  0x000077cfc8c73bd5 in ASN1_item_free () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#5  0x000077cfc8e274c0 in OPENSSL_sk_pop_free () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#6  0x000077cfc9fc7347 in modssl_X509_getSAN (p=p@entry=0x77cfa5dc8028, x509=x509@entry=0x613000170100, type=type@entry=2, onf=onf@entry=0x0, idx=idx@entry=-1, entries=entries@entry=0x77cfc1b349a0) at ssl_util_ssl.c:356
+#7  0x000077cfc9fbe71b in modssl_var_extract_san_entries (t=t@entry=0x77cfa5dc88e0, ssl=ssl@entry=0x624000262100, p=0x77cfa5dc8028) at ssl_engine_vars.c:1024
+#8  0x000077cfc9faf007 in ssl_hook_Fixup (r=0x77cfa5dc80a0) at ssl_engine_kernel.c:1386
+#9  0x00000000004941f5 in ap_run_fixups (r=r@entry=0x77cfa5dc80a0) at request.c:86
+#10 0x000000000049cd80 in ap_process_request_internal (r=r@entry=0x77cfa5dc80a0) at request.c:416
+
+Thread 15 (Thread 0x77cfc23566c0 (LWP 40) "httpd"):
+#0  __sanitizer::RunFreeHooks (ptr=ptr@entry=0x602003387490) at ../../../../src/libsanitizer/sanitizer_common/sanitizer_common.cpp:312
+#1  0x000077cfcac048ab in __asan::Allocator::Deallocate (alloc_type=__asan::FROM_MALLOC, stack=0x77cfc2354f80, delete_alignment=0, delete_size=0, ptr=0x602003387490, this=0x77cfcad17dc0 <__asan::instance>) at ../../../../src/libsanitizer/asan/asan_allocator.cpp:692
+#2  __asan::asan_free (ptr=ptr@entry=0x602003387490, stack=stack@entry=0x77cfc2354f80, alloc_type=alloc_type@entry=__asan::FROM_MALLOC) at ../../../../src/libsanitizer/asan/asan_allocator.cpp:955
+#3  0x000077cfcac9367f in __interceptor_free (ptr=0x602003387490) at ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:53
+#4  0x000077cfc8c67405 in ?? () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#5  0x000077cfc8c73857 in ?? () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#6  0x000077cfc8c73cc3 in ?? () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#7  0x000077cfc8c73ba1 in ?? () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#8  0x000077cfc8c73bd5 in ASN1_item_free () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#9  0x000077cfc8e274c0 in OPENSSL_sk_pop_free () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#10 0x000077cfc9fc7347 in modssl_X509_getSAN (p=p@entry=0x77cfa5dba028, x509=x509@entry=0x613000170100, type=type@entry=2, onf=onf@entry=0x0, idx=idx@entry=-1, entries=entries@entry=0x77cfc23559a0) at ssl_util_ssl.c:356
+
+Thread 14 (Thread 0x77cfc2b696c0 (LWP 39) "httpd"):
+#0  0x000077cfcacb5afb in __sanitizer::StackDepotBase<__sanitizer::StackDepotNode, 1, 20>::Put (this=this@entry=0x77cfcae3b420 <__sanitizer::theDepot>, args=..., inserted=inserted@entry=0x0) at ../../../../src/libsanitizer/sanitizer_common/sanitizer_stackdepotbase.h:124
+#1  0x000077cfcacb54c8 in __sanitizer::StackDepotPut (stack=...) at ../../../../src/libsanitizer/sanitizer_common/sanitizer_stackdepot.cpp:100
+#2  0x000077cfcac043f8 in __asan::Allocator::QuarantineChunk (this=this@entry=0x77cfcad17dc0 <__asan::instance>, m=m@entry=0x6030027208b0, stack=stack@entry=0x77cfc2b67fa0, ptr=0x6030027208c0) at ../../../../src/libsanitizer/asan/asan_allocator.cpp:639
+#3  0x000077cfcac04942 in __asan::Allocator::Deallocate (alloc_type=__asan::FROM_MALLOC, stack=0x77cfc2b67fa0, delete_alignment=0, delete_size=0, ptr=0x6030027208c0, this=0x77cfcad17dc0 <__asan::instance>) at ../../../../src/libsanitizer/asan/asan_allocator.cpp:713
+#4  0x000077cfcac9367f in __interceptor_free (ptr=0x6030027208c0) at ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:53
+#5  0x000077cfc8c73857 in ?? () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#6  0x000077cfc8c73cc3 in ?? () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#7  0x000077cfc8c73ba1 in ?? () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#8  0x000077cfc8c73bd5 in ASN1_item_free () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#9  0x000077cfc8e274c0 in OPENSSL_sk_pop_free () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#10 0x000077cfc9fc7347 in modssl_X509_getSAN (p=p@entry=0x77cfa5de4028, x509=x509@entry=0x613000170100, type=type@entry=2, onf=onf@entry=0x0, idx=idx@entry=-1, entries=entries@entry=0x77cfc2b689a0) at ssl_util_ssl.c:356
+
+Thread 13 (Thread 0x77cfc336a6c0 (LWP 38) "httpd"):
+#0  0x000077cfc8c7f2b5 in BIO_ctrl () from /lib/x86_64-linux-gnu/libcrypto.so.3
+#1  0x000077cfc9fc6cc0 in modssl_bio_free_read (p=p@entry=0x77cfa5dd8028, bio=bio@entry=0x60d0024ddd00) at ssl_util_ssl.c:190
+#2  0x000077cfc9fc6d7e in modssl_ASN1_STRING_convert (p=p@entry=0x77cfa5dd8028, asn1str=0x6030028152d0, raw=raw@entry=0) at ssl_util_ssl.c:217
+#3  0x000077cfc9fc7015 in modssl_X509_getSAN (p=p@entry=0x77cfa5dd8028, x509=x509@entry=0x613000170100, type=type@entry=2, onf=onf@entry=0x0, idx=idx@entry=-1, entries=entries@entry=0x77cfc33699a0) at ssl_util_ssl.c:325
+#4  0x000077cfc9fbe71b in modssl_var_extract_san_entries (t=t@entry=0x77cfa5dd88e0, ssl=ssl@entry=0x624000262100, p=0x77cfa5dd8028) at ssl_engine_vars.c:1024
+#5  0x000077cfc9faf007 in ssl_hook_Fixup (r=0x77cfa5dd80a0) at ssl_engine_kernel.c:1386
+#6  0x00000000004941f5 in ap_run_fixups (r=r@entry=0x77cfa5dd80a0) at request.c:86
+#7  0x000000000049cd80 in ap_process_request_internal (r=r@entry=0x77cfa5dd80a0) at request.c:416
+#8  0x00000000004f030c in ap_process_async_request (r=r@entry=0x77cfa5dd80a0) at http_request.c:450
+#9  0x00000000004f05a1 in ap_process_request (r=r@entry=0x77cfa5dd80a0) at http_request.c:487
+#10 0x000077cfc9b6d98f in c2_process (c=0x77cfa5dde0a0, conn_ctx=0x77cfa5dde3b8) at h2_c2.c:797

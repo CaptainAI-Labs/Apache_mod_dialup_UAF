@@ -1,0 +1,89 @@
+Catchpoint 1 (load)
+warning: Error disabling address space randomization: Operation not permitted
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+
+Catchpoint 1
+  Inferior loaded /opt/httpd-2.4.71/modules/mod_ssl.so
+__GI__dl_debug_state () at ./elf/dl-debug.c:117
+117	./elf/dl-debug.c: No such file or directory.
+Breakpoint 2 at 0x79f96c59a91c: file ssl_engine_io.c, line 1061.
+AH00515: WARNING: MaxRequestWorkers of 128 would require 4 servers and would exceed ServerLimit of 2, decreasing to 64. To increase, please see the ServerLimit directive.
+warning: Temporarily disabling breakpoints for unloaded shared library "/opt/httpd-2.4.71/modules/mod_ssl.so"
+[New Thread 0x79f96b3756c0 (LWP 27)]
+[New Thread 0x79f96ab746c0 (LWP 28)]
+[New Thread 0x79f96a3736c0 (LWP 29)]
+[New Thread 0x79f969b726c0 (LWP 30)]
+[New Thread 0x79f9693556c0 (LWP 31)]
+[New Thread 0x79f968b346c0 (LWP 32)]
+[New Thread 0x79f9683136c0 (LWP 33)]
+[New Thread 0x79f967af26c0 (LWP 34)]
+[New Thread 0x79f9672d16c0 (LWP 35)]
+[New Thread 0x79f966ab06c0 (LWP 36)]
+[New Thread 0x79f96628f6c0 (LWP 37)]
+[New Thread 0x79f965a6e6c0 (LWP 38)]
+[New Thread 0x79f96524d6c0 (LWP 39)]
+[New Thread 0x79f964a2c6c0 (LWP 40)]
+[New Thread 0x79f96420b6c0 (LWP 41)]
+[New Thread 0x79f9639ea6c0 (LWP 42)]
+[New Thread 0x79f9631c96c0 (LWP 43)]
+[New Thread 0x79f9629a86c0 (LWP 44)]
+[New Thread 0x79f9621876c0 (LWP 45)]
+[New Thread 0x79f9619666c0 (LWP 46)]
+[New Thread 0x79f9611456c0 (LWP 47)]
+[New Thread 0x79f9609246c0 (LWP 48)]
+[New Thread 0x79f9601036c0 (LWP 49)]
+[New Thread 0x79f95f8e26c0 (LWP 50)]
+[New Thread 0x79f95f0c16c0 (LWP 51)]
+[New Thread 0x79f95e8a06c0 (LWP 52)]
+[New Thread 0x79f95e07f6c0 (LWP 53)]
+[New Thread 0x79f95d85e6c0 (LWP 54)]
+[New Thread 0x79f95d03d6c0 (LWP 55)]
+[New Thread 0x79f95c81c6c0 (LWP 56)]
+[New Thread 0x79f95bffb6c0 (LWP 57)]
+[New Thread 0x79f95b7da6c0 (LWP 58)]
+[New Thread 0x79f95afa96c0 (LWP 59)]
+[New Thread 0x79f95a78a6c0 (LWP 60)]
+[New Thread 0x79f959f796c0 (LWP 61)]
+[New Thread 0x79f95975a6c0 (LWP 62)]
+[New Thread 0x79f958f3b6c0 (LWP 63)]
+[New Thread 0x79f95871c6c0 (LWP 64)]
+[New Thread 0x79f957efd6c0 (LWP 65)]
+[New Thread 0x79f9576de6c0 (LWP 66)]
+[New Thread 0x79f956ebf6c0 (LWP 67)]
+[New Thread 0x79f9566a06c0 (LWP 68)]
+[New Thread 0x79f955e816c0 (LWP 69)]
+[New Thread 0x79f9556626c0 (LWP 70)]
+[New Thread 0x79f954e436c0 (LWP 71)]
+[New Thread 0x79f9546246c0 (LWP 72)]
+[New Thread 0x79f953e056c0 (LWP 73)]
+[New Thread 0x79f9535e66c0 (LWP 74)]
+[New Thread 0x79f952dc76c0 (LWP 75)]
+[New Thread 0x79f9525a86c0 (LWP 76)]
+[New Thread 0x79f951d896c0 (LWP 77)]
+[New Thread 0x79f95156a6c0 (LWP 78)]
+[New Thread 0x79f950d4b6c0 (LWP 79)]
+[New Thread 0x79f95052c6c0 (LWP 80)]
+[New Thread 0x79f94fd0d6c0 (LWP 81)]
+[New Thread 0x79f94f4ee6c0 (LWP 82)]
+[New Thread 0x79f94eccf6c0 (LWP 83)]
+[New Thread 0x79f94e4b06c0 (LWP 84)]
+[New Thread 0x79f94dc916c0 (LWP 85)]
+[New Thread 0x79f94d4726c0 (LWP 86)]
+[New Thread 0x79f94cc536c0 (LWP 87)]
+[New Thread 0x79f94c4346c0 (LWP 88)]
+[New Thread 0x79f94bc156c0 (LWP 89)]
+[New Thread 0x79f94b3f66c0 (LWP 90)]
+[New Thread 0x79f94abd76c0 (LWP 91)]
+[New Thread 0x79f94a3b86c0 (LWP 92)]
+[Thread 0x79f95afa96c0 (LWP 59) exited]
+[Switching to Thread 0x79f95a78a6c0 (LWP 60)]
+
+Thread 35 "httpd" hit Breakpoint 2, ssl_filter_io_shutdown (filter_ctx=filter_ctx@entry=0x79f95afb6740, c=0x79f95afb6350, abortive=abortive@entry=0) at ssl_engine_io.c:1061
+1061	{
+MASTER thread=35 pssl=0x624000252100
+0x000079f96c5a0e93 in ssl_io_filter_output (f=<optimized out>, bb=<optimized out>) at ssl_engine_io.c:1970
+1970	                ssl_filter_io_shutdown(filter_ctx, f->c, 0);
+AFTER SSL_free: pssl=0x624000252100 asan_shadow_byte=253 poisoned=True
+RESULT: holders=0 poisoned=True
+[Inferior 1 (process 24) detached]

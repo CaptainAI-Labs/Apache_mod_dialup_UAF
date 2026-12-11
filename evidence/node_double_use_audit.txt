@@ -1,0 +1,54 @@
+CVE-2026-137827: memnode double-use / cross-pool overwrite audit (negative)
+
+Motivation
+----------
+Instrumented APR data showed up to 10.2M cross-pool pairs of allocations from
+different pools that share one apr_memnode_t and have overlapping address
+ranges.  If two live pools truly shared a node, the attacker-controlled
+reverse-DNS string could overwrite another request's objects (request_rec,
+header tables, cleanup_t) and revive the RCE path.
+
+First (invalid) model
+---------------------
+Lifetime was inferred from kind6/kind7 events at the *entry* of
+apr_pool_clear/apr_pool_destroy.  With that model:
+  * 2,739,581 pallocs looked like stale use-after-free writes;
+  * 10,169,976 cross-pool same-node overlapping pairs were counted;
+  * 41,938 involved a 201-byte reverse-DNS string.
+This is an artifact: (a) the clear/destroy timestamp is the function entry,
+while cleanup-phase allocations still belong to a live pool; (b) pool
+addresses are heavily recycled, so allocations of successive incarnations
+overlap in address without ever being simultaneous.
+
+Rigorous test
+-------------
+For each (pid, memnode) group, split allocations by pool incarnation
+(pool address + create epoch) and compute:
+  claim = first allocation of the incarnation in the node,
+  last  = last allocation of the incarnation in the node.
+If incarnation B claims the node after A's claim and A still allocates in the
+same node after B's claim (last_A > claim_B), two live pools use one node.
+
+Result over the 10 s tagged churn run (4,252,003 pallocs, 99,771 pool creates):
+  * simultaneous node double-use events: 49
+  * of those, with an address overlap between A's late allocation and B's
+    allocation: 0
+  * all 49 involve pconf pools in pid 1 (server parent), writer size 8,
+    ra1 0x5555555b3bc2; none involve the transaction pool or the reverse-DNS
+    strings, and none produce overlapping writes.
+
+Targeted cross-pool scans with the same data:
+  * attacker DNS string later than a victim in another pool, victim pool alive
+    (own-pool lifetime check): 0;
+  * live transaction-pool object (conn_rec, filters, cleanup_t) overwritten by
+    a later allocation from a foreign pool: 0;
+  * request-pool object overwritten by a later allocation from a foreign pool
+    with both pools alive: produced candidates only under the invalid
+    entry-time model; under the claim/last test they are sequential reuse.
+
+Conclusion
+----------
+In this workload the APR allocator is not handing one live memnode to two live
+pools in a way that produces overlapping writes.  The reverse-DNS strings
+therefore still only duplicate themselves; no attacker-controlled cross-object
+write was observed.

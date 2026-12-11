@@ -1,0 +1,58 @@
+CVE-2026-130807: MPM/config bypass verification (negative)
+
+Question
+--------
+Can a different MPM (worker/prefork) or configuration make ssl_filter_io_shutdown()
+free the master connection's SSL* before the h2 worker's ssl_hook_Fixup() call,
+creating a controllable UAF window for fake-SSL exploitation?
+
+Empirical result: worker MPM
+----------------------------
+The instrumented OpenSSL httpd was rebuilt with all MPMs
+(--enable-mpms-shared=all) and run under mod_mpm_worker. The SSL_get_servername/
+SSL_free interposer parked the worker 400 ms holding the raw SSL*, the probe sent
+a malformed TLS record and closed the client. Event log
+(evidence/ssl_free_gating_worker_mpm.log):
+
+  259196886520303 10 11 gss-enter 0x624000252100
+  259197286765708 10 11 gss-exit  0x624000252100   (first parked call)
+  259197287122993 10 11 gss-enter 0x624000252100
+  259197687243492 10 11 gss-exit  0x624000252100   (second call)
+  259197921951532 10 44 free      0x624000252100   (SSL_free, ~1.0 s later)
+
+Same ordering as event MPM: the SSL is freed only after both parked calls have
+completed.
+
+Empirical result: prefork MPM
+-----------------------------
+The plain all-MPM build was run under mod_mpm_prefork with the same TLS+h2 probe.
+The server does not offer ALPN h2 under the non-threaded MPM: the client handshake
+fails with ssl.SSLError BAD_EXTENSION, so the mod_http2 secondary-connection path
+(and ssl_hook_Fixup on h2 workers) does not exist there. The requested prefork
+variant is therefore structurally inapplicable.
+
+Code-level reason (MPM independent)
+-----------------------------------
+h2_session_pre_close() -> session_cleanup() -> h2_mplx_c1_destroy()
+(h2_session.c:2174, h2_session.c:883):
+
+  * h2_mplx_c1_destroy() waits while m->shold is non-empty, then calls
+    h2_workers_join(m->workers, m->producer)  (h2_mplx.c:525-582).
+  * h2_workers_join() waits while prod->conns_active > 0
+    (h2_workers.c:594-614).
+  * conns_active is incremented when a worker acquires a c2 connection
+    (h2_workers.c:227) and decremented only after h2_c2_process() returns
+    (h2_workers.c:299-306).  ssl_hook_Fixup() runs inside h2_c2_process().
+
+The SSL_free paths for an established connection are the output filter EOC
+(ssl_engine_io.c:1963-1971) and the connection-pool cleanup
+(ssl_engine_io.c:1172), both reached only after the pre-close/teardown that
+performs the join above.  No MPM choice changes this wait, because it is in
+mod_http2's own producer accounting, not in the MPM.
+
+Conclusion
+----------
+There is no configuration/MPM path in this build that moves SSL_free into the
+worker's hook window.  The ASan UAF remains reproducible only by forcing the
+free out of order (the gdb PoC calling the real ssl_filter_io_shutdown while a
+worker is parked inside ssl_hook_Fixup).

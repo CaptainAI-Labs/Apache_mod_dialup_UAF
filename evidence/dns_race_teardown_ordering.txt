@@ -1,0 +1,47 @@
+CVE-2026-137827 teardown-ordering measurements (instrumented APR build)
+
+Setup
+-----
+* httpd 2.4.71 + APR 1.7.5 with per-pthread binary allocation logs
+  (kind=1 palloc, kind=5/6/7 pool create/clear/destroy; CLOCK_MONOTONIC ns;
+  pool tag FNV hash).
+* LD_PRELOAD getnameinfo_sync.so holds every getnameinfo() caller until a
+  common tick (20 ms, later rebuilt to support SYNC_TICK_MS=100).
+* Client modes: normal churn; abrupt RST close; malformed HTTP/2 frame
+  (PING with length 9 -> FRAME_SIZE_ERROR -> session abort); the close/abort
+  was timed relative to the shim tick, including 15 ms before a 100 ms tick.
+* Reverse-DNS string identified as: size 201, pool tag FNV("transaction")
+  = 0xad61c4e319d38ef5 (the event-MPM per-connection pool), allocated by
+  apr_getnameinfo -> apr_pstrdup at libapr +0x1691c.
+
+Double handout (proves the race primitive)
+------------------------------------------
+* One connection's burst produces 40-66 concurrent size-201 allocations in
+  the same pool from different worker threads (p50 wakeup spread ~4 ms in
+  the instrumented build).
+* Genuine DNS-vs-DNS double handouts: same chunk start (start_off=0x0),
+  full 201-byte overlap, allocation timestamps tens to hundreds of ns
+  apart; 23 such pairs in one 10 s churn run after lifetime filtering.
+
+Cross-object overwrite: none, and why
+-------------------------------------
+* Non-201 allocations in the transaction pool are connection setup
+  (conn_rec, conn_config, filters, brigades, h2 conn ctx) before the burst,
+  and connection-teardown allocations after it.
+* Corrected per-pool, time-sorted overlap sweeps over all runs:
+    - 20 ms tick, normal churn:            0 cross-object pairs
+    - 20 ms tick, RST/abort-timed runs:    0 cross-object pairs
+    - 100 ms tick, abort 15 ms early:      0 cross-object pairs
+  (An earlier scan that reported 6 pairs used an unsorted timestamp array
+  with bisect; it was invalid and is superseded by this result.)
+* Clear/string ordering in the 100 ms-tick run (906 size-201 strings):
+    - minimum delay from the previous pool clear to a string: 85.652 ms
+    - minimum delay from a string to the next pool clear:      0.925 ms
+    - no string occurred within 30 ms after a clear without an intervening
+      new-connection setup allocation.
+* Conclusion: the HTTP/2 session teardown (which clears/recycles the
+  master transaction pool) is gated on the in-flight secondary requests.
+  The pool cannot be cleared or handed to a new connection while workers
+  are inside apr_getnameinfo. Therefore the stale-pstrdup-into-recycled-pool
+  primitive is not reachable in this configuration; the only overlaps are
+  the same 201-byte, same-content hostname string with itself.

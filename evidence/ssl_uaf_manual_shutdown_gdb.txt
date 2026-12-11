@@ -1,0 +1,235 @@
+Catchpoint 1 (load)
+warning: Error disabling address space randomization: Operation not permitted
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+
+Catchpoint 1
+  Inferior loaded /opt/httpd-2.4.71-osslasan/modules/mod_ssl.so
+__GI__dl_debug_state () at ./elf/dl-debug.c:117
+117	./elf/dl-debug.c: No such file or directory.
+Breakpoint 2 at 0x7e592c7aeeb0: file ssl_engine_kernel.c, line 1374.
+AH00515: WARNING: MaxRequestWorkers of 128 would require 4 servers and would exceed ServerLimit of 2, decreasing to 64. To increase, please see the ServerLimit directive.
+warning: Temporarily disabling breakpoints for unloaded shared library "/opt/httpd-2.4.71-osslasan/modules/mod_ssl.so"
+[New Thread 0x7e592aea76c0 (LWP 28)]
+[New Thread 0x7e592a6a66c0 (LWP 29)]
+[New Thread 0x7e5929ea56c0 (LWP 30)]
+[New Thread 0x7e59296a46c0 (LWP 31)]
+[New Thread 0x7e5928ea36c0 (LWP 32)]
+[New Thread 0x7e59286a26c0 (LWP 33)]
+[New Thread 0x7e5927e856c0 (LWP 34)]
+[New Thread 0x7e59276766c0 (LWP 35)]
+[New Thread 0x7e5926e596c0 (LWP 36)]
+[New Thread 0x7e592663c6c0 (LWP 37)]
+[New Thread 0x7e5925e1b6c0 (LWP 38)]
+[New Thread 0x7e59255fa6c0 (LWP 39)]
+[New Thread 0x7e5924dd96c0 (LWP 40)]
+[New Thread 0x7e59245b86c0 (LWP 41)]
+[New Thread 0x7e5923d976c0 (LWP 42)]
+[New Thread 0x7e59235766c0 (LWP 43)]
+[New Thread 0x7e5922d556c0 (LWP 44)]
+[New Thread 0x7e59225266c0 (LWP 45)]
+[New Thread 0x7e5921d056c0 (LWP 46)]
+[New Thread 0x7e59214f26c0 (LWP 47)]
+[New Thread 0x7e5920cd16c0 (LWP 48)]
+[New Thread 0x7e59204b06c0 (LWP 49)]
+[New Thread 0x7e591fc8f6c0 (LWP 50)]
+[New Thread 0x7e591f4606c0 (LWP 51)]
+[New Thread 0x7e591ec4d6c0 (LWP 52)]
+[New Thread 0x7e591e42c6c0 (LWP 53)]
+[New Thread 0x7e591dbfd6c0 (LWP 54)]
+[New Thread 0x7e591d3ea6c0 (LWP 55)]
+[New Thread 0x7e591cbc96c0 (LWP 56)]
+[New Thread 0x7e591c3a86c0 (LWP 57)]
+[New Thread 0x7e591bb876c0 (LWP 58)]
+[New Thread 0x7e591b3666c0 (LWP 59)]
+[New Thread 0x7e591ab356c0 (LWP 60)]
+[New Thread 0x7e591a3166c0 (LWP 61)]
+[New Thread 0x7e5919b056c0 (LWP 62)]
+[New Thread 0x7e59192f46c0 (LWP 63)]
+[New Thread 0x7e5918ac76c0 (LWP 64)]
+[New Thread 0x7e59182a86c0 (LWP 65)]
+[New Thread 0x7e5917a896c0 (LWP 66)]
+[New Thread 0x7e591726a6c0 (LWP 67)]
+[New Thread 0x7e5916a596c0 (LWP 68)]
+[New Thread 0x7e591621e6c0 (LWP 69)]
+[New Thread 0x7e5915a0d6c0 (LWP 70)]
+[New Thread 0x7e59151ee6c0 (LWP 71)]
+[New Thread 0x7e59149c16c0 (LWP 72)]
+[New Thread 0x7e59141b06c0 (LWP 73)]
+[New Thread 0x7e59139916c0 (LWP 74)]
+[New Thread 0x7e59131726c0 (LWP 75)]
+[New Thread 0x7e59129536c0 (LWP 76)]
+[New Thread 0x7e59121346c0 (LWP 77)]
+[New Thread 0x7e59119156c0 (LWP 78)]
+[New Thread 0x7e59110f66c0 (LWP 79)]
+[New Thread 0x7e59108d76c0 (LWP 80)]
+[New Thread 0x7e59100c66c0 (LWP 81)]
+[New Thread 0x7e590f8996c0 (LWP 82)]
+[New Thread 0x7e590f07a6c0 (LWP 83)]
+[New Thread 0x7e590e85b6c0 (LWP 84)]
+[New Thread 0x7e590e03c6c0 (LWP 85)]
+[New Thread 0x7e590d81d6c0 (LWP 86)]
+[New Thread 0x7e590cffe6c0 (LWP 87)]
+[New Thread 0x7e590c7df6c0 (LWP 88)]
+[New Thread 0x7e590bfc06c0 (LWP 89)]
+[New Thread 0x7e590b7936c0 (LWP 90)]
+[New Thread 0x7e590af826c0 (LWP 91)]
+[New Thread 0x7e590a7556c0 (LWP 92)]
+[New Thread 0x7e5909f446c0 (LWP 93)]
+[Thread 0x7e591ab356c0 (LWP 60) exited]
+[Switching to Thread 0x7e59296a46c0 (LWP 31)]
+
+Thread 5 "httpd" hit Breakpoint 2, ssl_hook_Fixup (r=0x7e59096120a0) at ssl_engine_kernel.c:1374
+1374	    apr_table_setn(env, "HTTPS", "on");
+HOOK frame=ssl_hook_Fixup ssl=0x624000252100
+REQ c2=0x7e59096180a0 c1=0x7e591ab42350
+FOUND filter_ctx=0x7e591ab42740 pssl=0x624000252100
+CALL ssl_filter_io_shutdown(ctx=0x7e591ab42740, c1=0x7e591ab42350, 0)
+AFTER_SHUTDOWN ssl=0x624000252100 asan_shadow=253 poisoned=True
+RESUME_WORKER
+[Thread 0x7e5909f446c0 (LWP 93) exited]
+[Thread 0x7e590a7556c0 (LWP 92) exited]
+[Thread 0x7e590af826c0 (LWP 91) exited]
+[Thread 0x7e590b7936c0 (LWP 90) exited]
+[Thread 0x7e590bfc06c0 (LWP 89) exited]
+[Thread 0x7e590c7df6c0 (LWP 88) exited]
+[Thread 0x7e590cffe6c0 (LWP 87) exited]
+[Thread 0x7e590d81d6c0 (LWP 86) exited]
+[Thread 0x7e590e03c6c0 (LWP 85) exited]
+[Thread 0x7e590e85b6c0 (LWP 84) exited]
+[Thread 0x7e590f07a6c0 (LWP 83) exited]
+[Thread 0x7e59100c66c0 (LWP 81) exited]
+[Thread 0x7e59108d76c0 (LWP 80) exited]
+[Thread 0x7e59110f66c0 (LWP 79) exited]
+[Thread 0x7e59119156c0 (LWP 78) exited]
+[Thread 0x7e59121346c0 (LWP 77) exited]
+[Thread 0x7e59129536c0 (LWP 76) exited]
+[Thread 0x7e59131726c0 (LWP 75) exited]
+[Thread 0x7e59139916c0 (LWP 74) exited]
+[Thread 0x7e59141b06c0 (LWP 73) exited]
+[Thread 0x7e59149c16c0 (LWP 72) exited]
+[Thread 0x7e59151ee6c0 (LWP 71) exited]
+[Thread 0x7e5915a0d6c0 (LWP 70) exited]
+[Thread 0x7e591621e6c0 (LWP 69) exited]
+[Thread 0x7e5916a596c0 (LWP 68) exited]
+[Thread 0x7e591726a6c0 (LWP 67) exited]
+[Thread 0x7e5917a896c0 (LWP 66) exited]
+[Thread 0x7e59182a86c0 (LWP 65) exited]
+[Thread 0x7e5918ac76c0 (LWP 64) exited]
+[Thread 0x7e59192f46c0 (LWP 63) exited]
+[Thread 0x7e5919b056c0 (LWP 62) exited]
+[Thread 0x7e591a3166c0 (LWP 61) exited]
+[Thread 0x7e591b3666c0 (LWP 59) exited]
+[Thread 0x7e591bb876c0 (LWP 58) exited]
+[Thread 0x7e591c3a86c0 (LWP 57) exited]
+[Thread 0x7e591cbc96c0 (LWP 56) exited]
+[Thread 0x7e591dbfd6c0 (LWP 54) exited]
+[Thread 0x7e591d3ea6c0 (LWP 55) exited]
+[Thread 0x7e591e42c6c0 (LWP 53) exited]
+[Thread 0x7e591ec4d6c0 (LWP 52) exited]
+[Thread 0x7e591f4606c0 (LWP 51) exited]
+[Thread 0x7e591fc8f6c0 (LWP 50) exited]
+[Thread 0x7e59204b06c0 (LWP 49) exited]
+[Thread 0x7e5920cd16c0 (LWP 48) exited]
+[Thread 0x7e59214f26c0 (LWP 47) exited]
+[Thread 0x7e5921d056c0 (LWP 46) exited]
+[Thread 0x7e59225266c0 (LWP 45) exited]
+[Thread 0x7e5922d556c0 (LWP 44) exited]
+[Thread 0x7e59235766c0 (LWP 43) exited]
+[Thread 0x7e5923d976c0 (LWP 42) exited]
+[Thread 0x7e59245b86c0 (LWP 41) exited]
+[Thread 0x7e5924dd96c0 (LWP 40) exited]
+[Thread 0x7e59255fa6c0 (LWP 39) exited]
+[Thread 0x7e5925e1b6c0 (LWP 38) exited]
+[Thread 0x7e592663c6c0 (LWP 37) exited]
+[Thread 0x7e5926e596c0 (LWP 36) exited]
+[Thread 0x7e59276766c0 (LWP 35) exited]
+[Thread 0x7e5927e856c0 (LWP 34) exited]
+[Thread 0x7e59286a26c0 (LWP 33) exited]
+[Thread 0x7e5928ea36c0 (LWP 32) exited]
+[Thread 0x7e59296a46c0 (LWP 31) exited]
+[Thread 0x7e5929ea56c0 (LWP 30) exited]
+[Thread 0x7e592a6a66c0 (LWP 29) exited]
+[Thread 0x7e592aea76c0 (LWP 28) exited]
+[Thread 0x7e592d03d800 (LWP 25) exited]
+No unwaited-for children left.
+STOPPED_AGAIN
+ASAN_REPORTS=/tmp/asan/asan.25
+RESULT: poisoned=True
+/build/gdb-kUlB6r/gdb-13.1/gdb/linux-nat.c:1407: internal-error: detach: Assertion `num_lwps (pid) == 1' failed.
+A problem internal to GDB has been detected,
+further debugging may prove unreliable.
+----- Backtrace -----
+0x565bef69040e ???
+0x565befa0eb3c ???
+0x565befa0ed7a ???
+0x565befb80c41 ???
+0x565bef840de1 ???
+0x565bef850da2 ???
+0x565bef9bed0b ???
+0x565bef7fc51a ???
+0x565bef6c2c94 ???
+0x565bef9d0287 ???
+0x565bef799e1c ???
+0x565bef9d1bf0 ???
+0x565bef6cc694 ???
+0x565bef6bfa02 ???
+0x565bef8622f7 ???
+0x565bef86238a ???
+0x565bef864394 ???
+0x565bef864f6a ???
+0x565bef5f3ca9 ???
+0x72fdc18bf249 __libc_start_call_main
+	../sysdeps/nptl/libc_start_call_main.h:58
+0x72fdc18bf304 __libc_start_main_impl
+	../csu/libc-start.c:360
+0x565bef5fae30 ???
+0xffffffffffffffff ???
+---------------------
+
+This is a bug, please report it.  For instructions, see:
+<https://www.gnu.org/software/gdb/bugs/>.
+
+
+
+Fatal signal: Segmentation fault
+----- Backtrace -----
+0x565bef69040e ???
+0x565bef799601 ???
+0x565bef799776 ???
+0x72fdc18d404f ???
+	./signal/../sysdeps/unix/sysv/linux/x86_64/libc_sigaction.c:0
+0x72fdc18be50f __GI_abort
+	./stdlib/abort.c:107
+0x565befa0ad29 ???
+0x565befa0ea88 ???
+0x565befa0ed7a ???
+0x565befb80c41 ???
+0x565bef840de1 ???
+0x565bef850da2 ???
+0x565bef9bed0b ???
+0x565bef7fc51a ???
+0x565bef6c2c94 ???
+0x565bef9d0287 ???
+0x565bef799e1c ???
+0x565bef9d1bf0 ???
+0x565bef6cc694 ???
+0x565bef6bfa02 ???
+0x565bef8622f7 ???
+0x565bef86238a ???
+0x565bef864394 ???
+0x565bef864f6a ???
+0x565bef5f3ca9 ???
+0x72fdc18bf249 __libc_start_call_main
+	../sysdeps/nptl/libc_start_call_main.h:58
+0x72fdc18bf304 __libc_start_main_impl
+	../csu/libc-start.c:360
+0x565bef5fae30 ???
+0xffffffffffffffff ???
+---------------------
+A fatal error internal to GDB has been detected, further
+debugging is not possible.  GDB will now terminate.
+
+This is a bug, please report it.  For instructions, see:
+<https://www.gnu.org/software/gdb/bugs/>.
+

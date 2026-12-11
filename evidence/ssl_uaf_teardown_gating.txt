@@ -1,0 +1,55 @@
+CVE-2026-130807: why the natural UAF window cannot be widened
+
+Instrumentation
+---------------
+* httpd 2.4.71 + ASan-instrumented OpenSSL 3.0.22.
+* LD_PRELOAD ssl_sni_sync.so interposes SSL_get_servername and SSL_free:
+    - SSL_get_servername logs "gss-enter <ssl>", optionally parks the
+      calling pthread (up to 400 ms) and drops a marker file, then calls the
+      real SSL_get_servername and logs "gss-exit <ssl>".
+    - SSL_free logs "free <ssl>".
+* The interposed SSL_get_servername is exactly the call ssl_hook_Fixup()
+  makes after it has fetched ssl = sslconn->ssl, i.e. the worker holds the
+  raw SSL* during the park.
+
+Attempted triggers
+------------------
+1. getnameinfo shim (park worker before the fixup), then malformed TLS
+   record + immediate client close: no UAF. sslconn->ssl and
+   filter_ctx->pssl are set to NULL by ssl_filter_io_shutdown, so a worker
+   that fetches the pointer after the shutdown sees NULL.
+2. SSL_get_servername interposer (park worker holding the pointer), then:
+   - malformed TLS record, client close;
+   - malformed TLS record + RST_STREAM, client close.
+   Neither freed the SSL during the park.
+
+Measured ordering (evidence/ssl_free_gated_after_parked_getnameinfo.log,
+one run; times in CLOCK_MONOTONIC ns)
+--------------------------------------------------------------------
+258118796240042  pid9  tid15  gss-enter 0x624000252100   <-- worker parked
+258118870096344  pid76 tid76  free      0x1f8d2b30       (other process)
+258119197046316  pid9  tid15  gss-exit  0x624000252100   <-- first call done
+258119197534297  pid9  tid15  gss-enter 0x624000252100   <-- second call
+258119597687708  pid9  tid15  gss-exit  0x624000252100
+258120031564916  pid9  tid47  free      0x624000252100   <-- freed ~834 ms
+                                                            after entry,
+                                                            after both calls
+
+The same ordering was observed with RST_STREAM before the TLS error:
+258154901251394 gss-enter 0x6240001a2100
+258155302039784 gss-exit
+258155302530681 gss-enter
+258155702684383 gss-exit
+258156118577629 free     0x6240001a2100
+
+Conclusion
+----------
+The connection teardown (which reaches ssl_filter_io_shutdown ->
+SSL_free) waits for the in-flight secondary request.  A worker holding the
+SSL* is only vulnerable in the few-instruction window between
+"ssl = sslconn->ssl" and the SSL call itself; the free cannot be moved into
+that window from outside, and parking the worker earlier makes it fetch
+NULL.  The ASan UAF is therefore only reproducible by forcing the free out
+of order (the gdb PoC calling the real ssl_filter_io_shutdown while a
+worker is parked inside ssl_hook_Fixup), not by the client-driven triggers
+tried here.
